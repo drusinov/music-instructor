@@ -1,0 +1,87 @@
+[
+  {
+    "id": 1,
+    "file": "/Users/rusinov/Downloads/Music Theory/Classical and Fingerstyle Guitar Techniques (Musicians Institute Master Class) (David Oakes) (Z-Library).pdf",
+    "pages": 61,
+    "text_pages": 0,
+    "extract": "tmp/pdfs/book-01.txt"
+  },
+  {
+    "id": 2,
+    "file": "/Users/rusinov/Downloads/Music Theory/Country Guitar Chord Songbook - Hal Leonard Restaurado (Hal Leonard) (Z-Library).pdf",
+    "pages": 183,
+    "text_pages": 0,
+    "extract": "tmp/pdfs/book-02.txt"
+  },
+  {
+    "id": 3,
+    "file": "/Users/rusinov/Downloads/Music Theory/Dream Theater Awake (Authentic Guitar-Tab) (Dream Theater) (Z-Library).pdf",
+    "pages": 154,
+    "text_pages": 0,
+    "extract": "tmp/pdfs/book-03.txt"
+  },
+  {
+    "id": 4,
+    "file": "/Users/rusinov/Downloads/Music Theory/Metallica Black, Guitar Tab (Metallica) (Z-Library).pdf",
+    "pages": 98,
+    "text_pages": 0,
+    "extract": "tmp/pdfs/book-04.txt"
+  },
+  {
+    "id": 5,
+    "file": "/Users/rusinov/Downloads/Music Theory/Music Theory (Nicolas Carter) (Z-Library).pdf",
+    "pages": 220,
+    "text_pages": 219,
+    "extract": "tmp/pdfs/book-05.txt"
+  },
+  {
+    "id": 6,
+    "file": "/Users/rusinov/Downloads/Music Theory/Pantera - Guitar Anthology Series - Authentic Guitar Tab Edition () (Z-Library).pdf",
+    "pages": 153,
+    "text_pages": 152,
+    "extract": "tmp/pdfs/book-06.txt"
+  },
+  {
+    "id": 7,
+    "file": "/Users/rusinov/Downloads/Music Theory/Pink Floyd - Guitar Chord Songbook - Hal Leonard Restaurado (Hal Leonard) (Z-Library).pdf",
+    "pages": 70,
+    "text_pages": 0,
+    "extract": "tmp/pdfs/book-07.txt"
+  },
+  {
+    "id": 8,
+    "file": "/Users/rusinov/Downloads/Music Theory/Pink Floyd - Guitar TAB Anthology (Pink Floyd) (Z-Library).pdf",
+    "pages": 151,
+    "text_pages": 0,
+    "extract": "tmp/pdfs/book-08.txt"
+  },
+  {
+    "id": 9,
+    "file": "/Users/rusinov/Downloads/Music Theory/Pink Floyd - The Wall - Guitar Tab Songbook (Pink Floyd) (Z-Library).pdf",
+    "pages": 207,
+    "text_pages": 0,
+    "extract": "tmp/pdfs/book-09.txt"
+  },
+  {
+    "id": 10,
+    "file": "/Users/rusinov/Downloads/Music Theory/Reddit Recommends/Guitar Fretboard Workbook (Barrett Tagliarino) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+    "pages": 80,
+    "text_pages": 0,
+    "extract": "tmp/pdfs/book-10.txt"
+  },
+  {
+    "id": 11,
+    "file": "/Users/rusinov/Downloads/Music Theory/Reddit Recommends/Music Theory for Guitarists (Tom Kolb) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+    "pages": 107,
+    "text_pages": 106,
+    "extract": "tmp/pdfs/book-11.txt"
+  },
+  {
+    "id": 12,
+    "file": "/Users/rusinov/Downloads/Music Theory/Teaching music theory (Eschman, Karl, 1891-1970) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+    "pages": 320,
+    "text_pages": 302,
+    "extract": "tmp/pdfs/book-12.txt",
+    "review": "Contents, preface and selected pedagogy passages reviewed; full text extracted but not fully studied."
+  }
+]

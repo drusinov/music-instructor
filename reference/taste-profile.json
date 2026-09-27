@@ -1,0 +1,4835 @@
+{
+  "earliest": "2014-11-19T08:08:31Z",
+  "latest": "2026-07-10T14:25:45Z",
+  "recent_window_start": "2025-07-10T14:25:45Z",
+  "audio_rows": 76101,
+  "music_rows": 76063,
+  "music_hours": 3029.8,
+  "ug_rows": 311,
+  "songsterr_favorites": 173,
+  "unique_saved_songs": 393,
+  "all_time": {
+    "artists": [
+      {
+        "artist": "Eminem",
+        "hours": 111.57
+      },
+      {
+        "artist": "Logic",
+        "hours": 85.8
+      },
+      {
+        "artist": "Bring Me The Horizon",
+        "hours": 72.31
+      },
+      {
+        "artist": "Kendrick Lamar",
+        "hours": 61.46
+      },
+      {
+        "artist": "Bad Omens",
+        "hours": 43.1
+      },
+      {
+        "artist": "Sleep Token",
+        "hours": 40.64
+      },
+      {
+        "artist": "Trivium",
+        "hours": 40.05
+      },
+      {
+        "artist": "Opeth",
+        "hours": 38.0
+      },
+      {
+        "artist": "Royal Blood",
+        "hours": 33.22
+      },
+      {
+        "artist": "Linkin Park",
+        "hours": 31.37
+      },
+      {
+        "artist": "V:RGO",
+        "hours": 31.32
+      },
+      {
+        "artist": "Jluch",
+        "hours": 30.5
+      },
+      {
+        "artist": "I Prevail",
+        "hours": 28.64
+      },
+      {
+        "artist": "While She Sleeps",
+        "hours": 28.3
+      },
+      {
+        "artist": "Spiritbox",
+        "hours": 26.9
+      },
+      {
+        "artist": "Dead Poet Society",
+        "hours": 25.83
+      },
+      {
+        "artist": "Asking Alexandria",
+        "hours": 24.04
+      },
+      {
+        "artist": "Highly Suspect",
+        "hours": 23.84
+      },
+      {
+        "artist": "Architects",
+        "hours": 22.43
+      },
+      {
+        "artist": "Голям Юс",
+        "hours": 20.55
+      },
+      {
+        "artist": "Alter Bridge",
+        "hours": 20.09
+      },
+      {
+        "artist": "Ghost",
+        "hours": 18.58
+      },
+      {
+        "artist": "Hopsin",
+        "hours": 17.42
+      },
+      {
+        "artist": "Boro Purvi",
+        "hours": 17.35
+      },
+      {
+        "artist": "Avenged Sevenfold",
+        "hours": 16.74
+      },
+      {
+        "artist": "NOTHING MORE",
+        "hours": 16.3
+      },
+      {
+        "artist": "Beartooth",
+        "hours": 16.12
+      },
+      {
+        "artist": "Stormzy",
+        "hours": 15.7
+      },
+      {
+        "artist": "Slipknot",
+        "hours": 15.05
+      },
+      {
+        "artist": "Of Mice & Men",
+        "hours": 14.23
+      }
+    ],
+    "tracks": [
+      {
+        "artist": "Eminem",
+        "title": "Lucky You (feat. Joyner Lucas)",
+        "minutes": 477.8,
+        "plays_30s": 124
+      },
+      {
+        "artist": "Eminem",
+        "title": "The Ringer",
+        "minutes": 440.9,
+        "plays_30s": 86
+      },
+      {
+        "artist": "Eminem",
+        "title": "Not Alike (feat. Royce Da 5'9)",
+        "minutes": 364.0,
+        "plays_30s": 79
+      },
+      {
+        "artist": "Sleep Token",
+        "title": "The Summoning",
+        "minutes": 344.4,
+        "plays_30s": 60
+      },
+      {
+        "artist": "Spiritbox",
+        "title": "Circle With Me",
+        "minutes": 338.3,
+        "plays_30s": 91
+      },
+      {
+        "artist": "Eminem",
+        "title": "Greatest",
+        "minutes": 304.4,
+        "plays_30s": 84
+      },
+      {
+        "artist": "Sleep Token",
+        "title": "Take Me Back To Eden",
+        "minutes": 299.7,
+        "plays_30s": 39
+      },
+      {
+        "artist": "Eminem",
+        "title": "Fall",
+        "minutes": 293.1,
+        "plays_30s": 71
+      },
+      {
+        "artist": "Eminem",
+        "title": "Venom - Music From The Motion Picture",
+        "minutes": 292.0,
+        "plays_30s": 71
+      },
+      {
+        "artist": "NOTHING MORE",
+        "title": "Jenny",
+        "minutes": 277.7,
+        "plays_30s": 73
+      },
+      {
+        "artist": "Logic",
+        "title": "44 More",
+        "minutes": 275.7,
+        "plays_30s": 94
+      },
+      {
+        "artist": "Spiritbox",
+        "title": "Rule Of Nines",
+        "minutes": 269.8,
+        "plays_30s": 78
+      },
+      {
+        "artist": "Highly Suspect",
+        "title": "Serotonia",
+        "minutes": 261.6,
+        "plays_30s": 50
+      },
+      {
+        "artist": "Eminem",
+        "title": "Kamikaze",
+        "minutes": 258.7,
+        "plays_30s": 82
+      },
+      {
+        "artist": "V:RGO",
+        "title": "PARALIA",
+        "minutes": 257.4,
+        "plays_30s": 60
+      },
+      {
+        "artist": "Eminem",
+        "title": "Stepping Stone",
+        "minutes": 257.4,
+        "plays_30s": 57
+      },
+      {
+        "artist": "I Prevail",
+        "title": "Bow Down",
+        "minutes": 251.5,
+        "plays_30s": 65
+      },
+      {
+        "artist": "Bad Omens",
+        "title": "THE DEATH OF PEACE OF MIND",
+        "minutes": 250.0,
+        "plays_30s": 63
+      },
+      {
+        "artist": "The Word Alive",
+        "title": "Misery",
+        "minutes": 242.3,
+        "plays_30s": 81
+      },
+      {
+        "artist": "Royal Blood",
+        "title": "Out of the Black",
+        "minutes": 241.2,
+        "plays_30s": 66
+      },
+      {
+        "artist": "Kendrick Lamar",
+        "title": "King Kunta",
+        "minutes": 240.3,
+        "plays_30s": 65
+      },
+      {
+        "artist": "Twenty One Pilots",
+        "title": "Chlorine",
+        "minutes": 236.4,
+        "plays_30s": 46
+      },
+      {
+        "artist": "Opeth",
+        "title": "Reverie / Harlequin Forest",
+        "minutes": 225.1,
+        "plays_30s": 26
+      },
+      {
+        "artist": "While She Sleeps",
+        "title": "Empire of Silence",
+        "minutes": 223.5,
+        "plays_30s": 56
+      },
+      {
+        "artist": "Logic",
+        "title": "Homicide (feat. Eminem)",
+        "minutes": 222.4,
+        "plays_30s": 58
+      },
+      {
+        "artist": "While She Sleeps",
+        "title": "Silence Speaks (feat. Oli Sykes)",
+        "minutes": 220.0,
+        "plays_30s": 46
+      },
+      {
+        "artist": "Joyner Lucas",
+        "title": "Isis",
+        "minutes": 218.4,
+        "plays_30s": 58
+      },
+      {
+        "artist": "Kendrick Lamar",
+        "title": "Money Trees",
+        "minutes": 217.3,
+        "plays_30s": 39
+      },
+      {
+        "artist": "Dead Poet Society",
+        "title": "Running In Circles",
+        "minutes": 216.2,
+        "plays_30s": 59
+      },
+      {
+        "artist": "Highly Suspect",
+        "title": "Lydia",
+        "minutes": 214.9,
+        "plays_30s": 59
+      },
+      {
+        "artist": "NOTHING MORE",
+        "title": "This Is The Time (Ballast)",
+        "minutes": 214.2,
+        "plays_30s": 62
+      },
+      {
+        "artist": "Dead Poet Society",
+        "title": ".intoodeep.",
+        "minutes": 213.1,
+        "plays_30s": 64
+      },
+      {
+        "artist": "Like A Storm",
+        "title": "The Devil Inside",
+        "minutes": 209.1,
+        "plays_30s": 61
+      },
+      {
+        "artist": "Russ",
+        "title": "Exposed",
+        "minutes": 206.6,
+        "plays_30s": 51
+      },
+      {
+        "artist": "Bad Omens",
+        "title": "The Worst In Me",
+        "minutes": 206.3,
+        "plays_30s": 58
+      },
+      {
+        "artist": "Kendrick Lamar",
+        "title": "HUMBLE.",
+        "minutes": 204.5,
+        "plays_30s": 73
+      },
+      {
+        "artist": "Royal Blood",
+        "title": "Little Monster",
+        "minutes": 203.2,
+        "plays_30s": 57
+      },
+      {
+        "artist": "Trivium",
+        "title": "Until the World Goes Cold",
+        "minutes": 201.9,
+        "plays_30s": 43
+      },
+      {
+        "artist": "Metallica",
+        "title": "No Leaf Clover - Live",
+        "minutes": 200.4,
+        "plays_30s": 40
+      },
+      {
+        "artist": "Bad Omens",
+        "title": "Just Pretend",
+        "minutes": 197.3,
+        "plays_30s": 61
+      },
+      {
+        "artist": "Logic",
+        "title": "Confessions of a Dangerous Mind",
+        "minutes": 196.7,
+        "plays_30s": 47
+      },
+      {
+        "artist": "Highly Suspect",
+        "title": "My Name Is Human",
+        "minutes": 196.0,
+        "plays_30s": 57
+      },
+      {
+        "artist": "cleopatrick",
+        "title": "hometown",
+        "minutes": 194.4,
+        "plays_30s": 51
+      },
+      {
+        "artist": "Eminem",
+        "title": "Killshot",
+        "minutes": 193.4,
+        "plays_30s": 49
+      },
+      {
+        "artist": "Sleep Token",
+        "title": "Emergence",
+        "minutes": 193.1,
+        "plays_30s": 33
+      },
+      {
+        "artist": "Mage",
+        "title": "The Words I Never Said In D&B",
+        "minutes": 193.0,
+        "plays_30s": 41
+      },
+      {
+        "artist": "Trivium",
+        "title": "The Heart from Your Hate",
+        "minutes": 191.5,
+        "plays_30s": 53
+      },
+      {
+        "artist": "Tion Wayne",
+        "title": "I Dunno (feat. Dutchavelli & Stormzy)",
+        "minutes": 190.1,
+        "plays_30s": 66
+      },
+      {
+        "artist": "Royal Blood",
+        "title": "Lights Out",
+        "minutes": 188.0,
+        "plays_30s": 52
+      },
+      {
+        "artist": "Dream Theater",
+        "title": "Endless Sacrifice",
+        "minutes": 187.4,
+        "plays_30s": 20
+      },
+      {
+        "artist": "Beartooth",
+        "title": "In Between",
+        "minutes": 185.5,
+        "plays_30s": 53
+      },
+      {
+        "artist": "Eminem",
+        "title": "Godzilla (feat. Juice WRLD)",
+        "minutes": 183.9,
+        "plays_30s": 56
+      },
+      {
+        "artist": "Ben Caplan",
+        "title": "Down to the River",
+        "minutes": 183.8,
+        "plays_30s": 43
+      },
+      {
+        "artist": "Kendrick Lamar",
+        "title": "Alright",
+        "minutes": 183.1,
+        "plays_30s": 59
+      },
+      {
+        "artist": "Eminem",
+        "title": "Normal",
+        "minutes": 179.4,
+        "plays_30s": 53
+      },
+      {
+        "artist": "Bring Me The Horizon",
+        "title": "The House of Wolves",
+        "minutes": 179.4,
+        "plays_30s": 58
+      },
+      {
+        "artist": "Pierce The Veil",
+        "title": "King For A Day",
+        "minutes": 178.6,
+        "plays_30s": 47
+      },
+      {
+        "artist": "Ghost",
+        "title": "Call Me Little Sunshine",
+        "minutes": 175.7,
+        "plays_30s": 40
+      },
+      {
+        "artist": "Avenged Sevenfold",
+        "title": "Bat Country",
+        "minutes": 175.5,
+        "plays_30s": 39
+      },
+      {
+        "artist": "Hopsin",
+        "title": "Witch Doctor",
+        "minutes": 174.8,
+        "plays_30s": 42
+      },
+      {
+        "artist": "Palaye Royale",
+        "title": "Mr. Doctor Man",
+        "minutes": 174.7,
+        "plays_30s": 49
+      },
+      {
+        "artist": "I Prevail",
+        "title": "There’s Fear In Letting Go",
+        "minutes": 173.5,
+        "plays_30s": 46
+      },
+      {
+        "artist": "The Word Alive",
+        "title": "Trapped",
+        "minutes": 173.2,
+        "plays_30s": 49
+      },
+      {
+        "artist": "Dark Divine",
+        "title": "Halloweentown",
+        "minutes": 171.8,
+        "plays_30s": 48
+      },
+      {
+        "artist": "Pantera",
+        "title": "Cemetery Gates",
+        "minutes": 171.2,
+        "plays_30s": 30
+      },
+      {
+        "artist": "Nothing But Thieves",
+        "title": "I Was Just a Kid",
+        "minutes": 171.2,
+        "plays_30s": 43
+      },
+      {
+        "artist": "Panic! At The Disco",
+        "title": "The Ballad of Mona Lisa",
+        "minutes": 170.6,
+        "plays_30s": 48
+      },
+      {
+        "artist": "Asking Alexandria",
+        "title": "Into The Fire",
+        "minutes": 170.6,
+        "plays_30s": 50
+      },
+      {
+        "artist": "Kendrick Lamar",
+        "title": "The Blacker The Berry",
+        "minutes": 169.0,
+        "plays_30s": 35
+      },
+      {
+        "artist": "Highly Suspect",
+        "title": "Bloodfeather",
+        "minutes": 168.7,
+        "plays_30s": 45
+      }
+    ]
+  },
+  "recent": {
+    "artists": [
+      {
+        "artist": "Jluch",
+        "hours": 10.07
+      },
+      {
+        "artist": "Bad Omens",
+        "hours": 8.84
+      },
+      {
+        "artist": "Eminem",
+        "hours": 6.42
+      },
+      {
+        "artist": "Sleep Token",
+        "hours": 5.94
+      },
+      {
+        "artist": "V:RGO",
+        "hours": 5.68
+      },
+      {
+        "artist": "Currents",
+        "hours": 5.24
+      },
+      {
+        "artist": "I Prevail",
+        "hours": 5.19
+      },
+      {
+        "artist": "Bring Me The Horizon",
+        "hours": 4.16
+      },
+      {
+        "artist": "Dead Poet Society",
+        "hours": 4.15
+      },
+      {
+        "artist": "Catch Your Breath",
+        "hours": 4.11
+      },
+      {
+        "artist": "Spiritbox",
+        "hours": 4.05
+      },
+      {
+        "artist": "156/Silence",
+        "hours": 3.75
+      },
+      {
+        "artist": "Imera",
+        "hours": 3.68
+      },
+      {
+        "artist": "The Plot In You",
+        "hours": 3.65
+      },
+      {
+        "artist": "Architects",
+        "hours": 3.56
+      },
+      {
+        "artist": "Gena",
+        "hours": 3.19
+      },
+      {
+        "artist": "Death",
+        "hours": 3.15
+      },
+      {
+        "artist": "I See Stars",
+        "hours": 3.1
+      },
+      {
+        "artist": "Dayseeker",
+        "hours": 2.99
+      },
+      {
+        "artist": "Sleep Theory",
+        "hours": 2.91
+      },
+      {
+        "artist": "Logic",
+        "hours": 2.8
+      },
+      {
+        "artist": "We Came As Romans",
+        "hours": 2.79
+      },
+      {
+        "artist": "Linkin Park",
+        "hours": 2.76
+      },
+      {
+        "artist": "NOTHING MORE",
+        "hours": 2.58
+      },
+      {
+        "artist": "Polaris",
+        "hours": 2.55
+      },
+      {
+        "artist": "Memphis May Fire",
+        "hours": 2.52
+      },
+      {
+        "artist": "Motionless In White",
+        "hours": 2.43
+      },
+      {
+        "artist": "Tsar Pluh",
+        "hours": 2.41
+      },
+      {
+        "artist": "Kendrick Lamar",
+        "hours": 2.35
+      },
+      {
+        "artist": "Highly Suspect",
+        "hours": 2.26
+      }
+    ],
+    "tracks": [
+      {
+        "artist": "Jluch",
+        "title": "Шпалир",
+        "minutes": 100.3,
+        "plays_30s": 29
+      },
+      {
+        "artist": "Imera",
+        "title": "Плячка",
+        "minutes": 63.6,
+        "plays_30s": 15
+      },
+      {
+        "artist": "I See Stars",
+        "title": "Anomaly",
+        "minutes": 59.4,
+        "plays_30s": 18
+      },
+      {
+        "artist": "We Came As Romans",
+        "title": "bad luck",
+        "minutes": 55.7,
+        "plays_30s": 17
+      },
+      {
+        "artist": "Death",
+        "title": "Crystal Mountain",
+        "minutes": 53.6,
+        "plays_30s": 11
+      },
+      {
+        "artist": "Spiritbox",
+        "title": "Jaded",
+        "minutes": 50.5,
+        "plays_30s": 12
+      },
+      {
+        "artist": "Bad Omens",
+        "title": "The Worst In Me",
+        "minutes": 49.9,
+        "plays_30s": 15
+      },
+      {
+        "artist": "Deftones",
+        "title": "Passenger",
+        "minutes": 48.0,
+        "plays_30s": 8
+      },
+      {
+        "artist": "Gena",
+        "title": "XO",
+        "minutes": 47.6,
+        "plays_30s": 20
+      },
+      {
+        "artist": "156/Silence",
+        "title": "Character Development (Cold Start)",
+        "minutes": 46.9,
+        "plays_30s": 14
+      },
+      {
+        "artist": "Jluch",
+        "title": "Охаа",
+        "minutes": 46.3,
+        "plays_30s": 16
+      },
+      {
+        "artist": "Holding Absence",
+        "title": "Afterlife",
+        "minutes": 45.4,
+        "plays_30s": 15
+      },
+      {
+        "artist": "Bad Omens",
+        "title": "Nowhere To Go",
+        "minutes": 44.4,
+        "plays_30s": 11
+      },
+      {
+        "artist": "Imera",
+        "title": "Глад",
+        "minutes": 43.8,
+        "plays_30s": 17
+      },
+      {
+        "artist": "Death",
+        "title": "Voice of the Soul",
+        "minutes": 43.5,
+        "plays_30s": 14
+      },
+      {
+        "artist": "Sleep Token",
+        "title": "Emergence",
+        "minutes": 43.1,
+        "plays_30s": 8
+      },
+      {
+        "artist": "Spiritbox",
+        "title": "Circle With Me",
+        "minutes": 43.0,
+        "plays_30s": 11
+      },
+      {
+        "artist": "Currents",
+        "title": "Remember Me",
+        "minutes": 42.8,
+        "plays_30s": 11
+      },
+      {
+        "artist": "Kendrick Lamar",
+        "title": "m.A.A.d city",
+        "minutes": 40.8,
+        "plays_30s": 9
+      },
+      {
+        "artist": "Secta",
+        "title": "ОТ 0 ДО 100",
+        "minutes": 40.4,
+        "plays_30s": 13
+      },
+      {
+        "artist": "Gena",
+        "title": "128",
+        "minutes": 40.4,
+        "plays_30s": 10
+      },
+      {
+        "artist": "Sleep Theory",
+        "title": "Static",
+        "minutes": 40.3,
+        "plays_30s": 12
+      },
+      {
+        "artist": "I Prevail",
+        "title": "There’s Fear In Letting Go",
+        "minutes": 39.4,
+        "plays_30s": 10
+      },
+      {
+        "artist": "Bad Omens",
+        "title": "The Grey",
+        "minutes": 38.9,
+        "plays_30s": 10
+      },
+      {
+        "artist": "I See Stars",
+        "title": "are we 3ven?",
+        "minutes": 38.7,
+        "plays_30s": 10
+      },
+      {
+        "artist": "So Called Crew",
+        "title": "Джон Мейтрикс",
+        "minutes": 38.2,
+        "plays_30s": 14
+      },
+      {
+        "artist": "156/Silence",
+        "title": "Our Parting Ways",
+        "minutes": 37.6,
+        "plays_30s": 11
+      },
+      {
+        "artist": "Currents",
+        "title": "Let Me Leave",
+        "minutes": 36.7,
+        "plays_30s": 14
+      },
+      {
+        "artist": "I Prevail",
+        "title": "Bow Down",
+        "minutes": 36.6,
+        "plays_30s": 9
+      },
+      {
+        "artist": "156/Silence",
+        "title": "Better Written Villain",
+        "minutes": 36.1,
+        "plays_30s": 12
+      },
+      {
+        "artist": "J. Cole",
+        "title": "A Tale Of 2 Citiez",
+        "minutes": 36.0,
+        "plays_30s": 9
+      },
+      {
+        "artist": "TSS",
+        "title": "KILLING ME",
+        "minutes": 35.7,
+        "plays_30s": 10
+      },
+      {
+        "artist": "Dark Divine",
+        "title": "Cold",
+        "minutes": 35.6,
+        "plays_30s": 10
+      },
+      {
+        "artist": "Memphis May Fire",
+        "title": "Make Believe",
+        "minutes": 35.6,
+        "plays_30s": 12
+      },
+      {
+        "artist": "Bad Omens",
+        "title": "Mercy",
+        "minutes": 35.2,
+        "plays_30s": 8
+      },
+      {
+        "artist": "Currents",
+        "title": "Kill the Ache",
+        "minutes": 35.0,
+        "plays_30s": 11
+      },
+      {
+        "artist": "Currents",
+        "title": "Better Days",
+        "minutes": 34.7,
+        "plays_30s": 10
+      },
+      {
+        "artist": "Dayseeker",
+        "title": "Neon Grave",
+        "minutes": 34.4,
+        "plays_30s": 10
+      },
+      {
+        "artist": "BZ",
+        "title": "2 G's",
+        "minutes": 34.4,
+        "plays_30s": 14
+      },
+      {
+        "artist": "Father Of Peace",
+        "title": "Enemy",
+        "minutes": 34.4,
+        "plays_30s": 10
+      },
+      {
+        "artist": "Thornhill",
+        "title": "Mercia",
+        "minutes": 34.3,
+        "plays_30s": 9
+      },
+      {
+        "artist": "50 Cent",
+        "title": "Many Men (Wish Death)",
+        "minutes": 34.2,
+        "plays_30s": 8
+      },
+      {
+        "artist": "mgk",
+        "title": "el Diablo",
+        "minutes": 34.1,
+        "plays_30s": 14
+      },
+      {
+        "artist": "Catch Your Breath",
+        "title": "21 Gun Salute",
+        "minutes": 33.3,
+        "plays_30s": 9
+      },
+      {
+        "artist": "Dead Poet Society",
+        "title": ".intoodeep.",
+        "minutes": 32.8,
+        "plays_30s": 10
+      },
+      {
+        "artist": "PRESIDENT",
+        "title": "In the Name of the Father",
+        "minutes": 31.8,
+        "plays_30s": 9
+      },
+      {
+        "artist": "Владислав Керанов",
+        "title": "Приказки за лека нощ",
+        "minutes": 31.7,
+        "plays_30s": 9
+      },
+      {
+        "artist": "Dead Poet Society",
+        "title": "Running In Circles",
+        "minutes": 31.6,
+        "plays_30s": 8
+      },
+      {
+        "artist": "Jluch",
+        "title": "Otgore",
+        "minutes": 31.5,
+        "plays_30s": 11
+      },
+      {
+        "artist": "Catch Your Breath",
+        "title": "Shame On Me",
+        "minutes": 31.4,
+        "plays_30s": 10
+      },
+      {
+        "artist": "156/Silence",
+        "title": "Target Acquired",
+        "minutes": 31.4,
+        "plays_30s": 8
+      },
+      {
+        "artist": "Jluch",
+        "title": "Студен душ",
+        "minutes": 31.4,
+        "plays_30s": 12
+      },
+      {
+        "artist": "Bad Omens",
+        "title": "ANYTHING > HUMAN",
+        "minutes": 30.8,
+        "plays_30s": 9
+      },
+      {
+        "artist": "Imera",
+        "title": "Висша цел",
+        "minutes": 30.5,
+        "plays_30s": 13
+      },
+      {
+        "artist": "Hopsin",
+        "title": "Rebirth",
+        "minutes": 30.5,
+        "plays_30s": 8
+      },
+      {
+        "artist": "I Prevail",
+        "title": "Gasoline",
+        "minutes": 30.4,
+        "plays_30s": 12
+      },
+      {
+        "artist": "Tsar Pluh",
+        "title": "Бог за ден",
+        "minutes": 30.4,
+        "plays_30s": 7
+      },
+      {
+        "artist": "Sleep Token",
+        "title": "Caramel",
+        "minutes": 30.3,
+        "plays_30s": 8
+      },
+      {
+        "artist": "Point North",
+        "title": "Safe And Sound",
+        "minutes": 30.2,
+        "plays_30s": 9
+      },
+      {
+        "artist": "We Came As Romans",
+        "title": "Learning to Survive",
+        "minutes": 30.2,
+        "plays_30s": 10
+      },
+      {
+        "artist": "Katatonia",
+        "title": "Soil's Song",
+        "minutes": 29.8,
+        "plays_30s": 8
+      },
+      {
+        "artist": "The Plot In You",
+        "title": "Divide",
+        "minutes": 29.7,
+        "plays_30s": 9
+      },
+      {
+        "artist": "Sleep Token",
+        "title": "Sugar",
+        "minutes": 29.6,
+        "plays_30s": 7
+      },
+      {
+        "artist": "Eminem",
+        "title": "Business",
+        "minutes": 29.4,
+        "plays_30s": 7
+      },
+      {
+        "artist": "PRESIDENT",
+        "title": "Fearless",
+        "minutes": 29.3,
+        "plays_30s": 9
+      },
+      {
+        "artist": "Bad Omens",
+        "title": "Limits",
+        "minutes": 29.1,
+        "plays_30s": 9
+      },
+      {
+        "artist": "Gena",
+        "title": "Интервенция",
+        "minutes": 29.1,
+        "plays_30s": 9
+      },
+      {
+        "artist": "Terror Squad",
+        "title": "Lean Back",
+        "minutes": 28.9,
+        "plays_30s": 7
+      },
+      {
+        "artist": "Our Promise",
+        "title": "Panic Waves",
+        "minutes": 28.9,
+        "plays_30s": 7
+      },
+      {
+        "artist": "V:RGO",
+        "title": "CHUMBER",
+        "minutes": 28.8,
+        "plays_30s": 11
+      }
+    ]
+  },
+  "saved_songs": [
+    {
+      "artist": "Death",
+      "title": "Crystal Mountain",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 53.6,
+      "recent_minutes": 53.6
+    },
+    {
+      "artist": "Spiritbox",
+      "title": "Jaded",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 115.3,
+      "recent_minutes": 50.5
+    },
+    {
+      "artist": "Bad Omens",
+      "title": "The Worst In Me",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 206.3,
+      "recent_minutes": 49.9
+    },
+    {
+      "artist": "Deftones",
+      "title": "Passenger",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 53.3,
+      "recent_minutes": 48.0
+    },
+    {
+      "artist": "Death",
+      "title": "Voice Of The Soul",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 43.5,
+      "recent_minutes": 43.5
+    },
+    {
+      "artist": "I Prevail",
+      "title": "Bow Down",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 251.5,
+      "recent_minutes": 36.6
+    },
+    {
+      "artist": "Dead Poet Society",
+      "title": "Running In Circles",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 216.2,
+      "recent_minutes": 31.6
+    },
+    {
+      "artist": "I Prevail",
+      "title": "Gasoline",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 136.4,
+      "recent_minutes": 30.4
+    },
+    {
+      "artist": "Katatonia",
+      "title": "Soil's Song",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 29.8,
+      "recent_minutes": 29.8
+    },
+    {
+      "artist": "The Plot In You",
+      "title": "Divide",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 81.6,
+      "recent_minutes": 29.7
+    },
+    {
+      "artist": "Sleep Token",
+      "title": "Sugar",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 79.6,
+      "recent_minutes": 29.6
+    },
+    {
+      "artist": "PRESIDENT",
+      "title": "Fearless",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 32.9,
+      "recent_minutes": 29.3
+    },
+    {
+      "artist": "Bad Omens",
+      "title": "Limits",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 107.1,
+      "recent_minutes": 29.1
+    },
+    {
+      "artist": "Of Mice & Men",
+      "title": "Obsolete",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 102.6,
+      "recent_minutes": 28.2
+    },
+    {
+      "artist": "Sleep Token",
+      "title": "Jaws",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 55.8,
+      "recent_minutes": 27.8
+    },
+    {
+      "artist": "I See Stars",
+      "title": "SPLIT",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 32.6,
+      "recent_minutes": 27.5
+    },
+    {
+      "artist": "Dayseeker",
+      "title": "Sleep Talk",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 31.2,
+      "recent_minutes": 26.7
+    },
+    {
+      "artist": "Death",
+      "title": "Spirit Crusher",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 25.8,
+      "recent_minutes": 25.8
+    },
+    {
+      "artist": "Jinjer",
+      "title": "Pisces",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 163.0,
+      "recent_minutes": 25.5
+    },
+    {
+      "artist": "Bullet For My Valentine",
+      "title": "Tears Dont Fall",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 70.7,
+      "recent_minutes": 24.6
+    },
+    {
+      "artist": "Memphis May Fire",
+      "title": "Misery",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 86.2,
+      "recent_minutes": 24.1
+    },
+    {
+      "artist": "Architects",
+      "title": "Doomsday",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 117.3,
+      "recent_minutes": 24.0
+    },
+    {
+      "artist": "Linkin Park",
+      "title": "A Place For My Head",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 124.8,
+      "recent_minutes": 24.0
+    },
+    {
+      "artist": "The Plot In You",
+      "title": "Forgotten",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 44.0,
+      "recent_minutes": 23.5
+    },
+    {
+      "artist": "Slipknot",
+      "title": "Before I Forget",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 64.5,
+      "recent_minutes": 23.2
+    },
+    {
+      "artist": "The Plot In You",
+      "title": "Feel Nothing",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 133.3,
+      "recent_minutes": 23.1
+    },
+    {
+      "artist": "Nothing More",
+      "title": "This Is the Time (Ballast)",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 214.2,
+      "recent_minutes": 22.1
+    },
+    {
+      "artist": "Beartooth",
+      "title": "In Between",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 185.5,
+      "recent_minutes": 21.3
+    },
+    {
+      "artist": "Asking Alexandria",
+      "title": "Alone In A Room",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 129.2,
+      "recent_minutes": 20.6
+    },
+    {
+      "artist": "Nothing More",
+      "title": "Jenny",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 277.7,
+      "recent_minutes": 19.9
+    },
+    {
+      "artist": "While She Sleeps",
+      "title": "Silence Speaks",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 84.4,
+      "recent_minutes": 19.9
+    },
+    {
+      "artist": "Highly Suspect",
+      "title": "Bloodfeather",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 168.7,
+      "recent_minutes": 19.5
+    },
+    {
+      "artist": "Bad Omens",
+      "title": "Like A Villain",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 154.8,
+      "recent_minutes": 19.3
+    },
+    {
+      "artist": "Death",
+      "title": "Symbolic",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 19.2,
+      "recent_minutes": 19.2
+    },
+    {
+      "artist": "Bring Me The Horizon",
+      "title": "Shadow Moses",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 137.1,
+      "recent_minutes": 18.5
+    },
+    {
+      "artist": "Three Days Grace",
+      "title": "So Called Life",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 108.6,
+      "recent_minutes": 18.2
+    },
+    {
+      "artist": "Three Days Grace",
+      "title": "Never Too Late",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 45.6,
+      "recent_minutes": 16.7
+    },
+    {
+      "artist": "Trivium",
+      "title": "The Heart From Your Hate",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 199.7,
+      "recent_minutes": 16.6
+    },
+    {
+      "artist": "Sleep Token",
+      "title": "Rain",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 75.4,
+      "recent_minutes": 16.4
+    },
+    {
+      "artist": "LANDMVRKS",
+      "title": "Sulfur",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 40.5,
+      "recent_minutes": 16.3
+    },
+    {
+      "artist": "Architects",
+      "title": "Curse",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 151.9,
+      "recent_minutes": 15.7
+    },
+    {
+      "artist": "Linkin Park",
+      "title": "Papercut",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 109.9,
+      "recent_minutes": 15.5
+    },
+    {
+      "artist": "Catch Your Breath",
+      "title": "Dial Tone",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 144.5,
+      "recent_minutes": 15.5
+    },
+    {
+      "artist": "Slipknot",
+      "title": "Duality",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 118.9,
+      "recent_minutes": 15.3
+    },
+    {
+      "artist": "LANDMVRKS",
+      "title": "Creature",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 63.6,
+      "recent_minutes": 15.0
+    },
+    {
+      "artist": "Currents",
+      "title": "Unfamiliar.",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 20.4,
+      "recent_minutes": 15.0
+    },
+    {
+      "artist": "Lorna Shore",
+      "title": "To The Hellfire",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 19.2,
+      "recent_minutes": 14.8
+    },
+    {
+      "artist": "Architects",
+      "title": "Deep Fake",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 161.1,
+      "recent_minutes": 14.4
+    },
+    {
+      "artist": "Spiritbox",
+      "title": "Rule of Nines",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 269.8,
+      "recent_minutes": 14.1
+    },
+    {
+      "artist": "Linkin Park",
+      "title": "One Step Closer",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 105.4,
+      "recent_minutes": 14.0
+    },
+    {
+      "artist": "Motionless In White",
+      "title": "Voices",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 131.7,
+      "recent_minutes": 14.0
+    },
+    {
+      "artist": "Royal Blood",
+      "title": "Little Monster",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 203.2,
+      "recent_minutes": 13.9
+    },
+    {
+      "artist": "Highly Suspect",
+      "title": "Lydia",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 214.9,
+      "recent_minutes": 13.8
+    },
+    {
+      "artist": "Bring Me The Horizon",
+      "title": "Teardrops",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 127.8,
+      "recent_minutes": 13.8
+    },
+    {
+      "artist": "Northlane",
+      "title": "Bloodline",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 165.3,
+      "recent_minutes": 13.8
+    },
+    {
+      "artist": "Periphery",
+      "title": "Marigold",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 87.3,
+      "recent_minutes": 13.6
+    },
+    {
+      "artist": "Of Mice & Men",
+      "title": "Bones Exposed",
+      "sources": [
+        "Songsterr",
+        "Ultimate Guitar"
+      ],
+      "minutes": 42.8,
+      "recent_minutes": 13.1
+    },
+    {
+      "artist": "Of Mice & Men",
+      "title": "Would You Still Be There",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 141.9,
+      "recent_minutes": 13.0
+    },
+    {
+      "artist": "Architects",
+      "title": "Animals",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 107.3,
+      "recent_minutes": 12.3
+    },
+    {
+      "artist": "Skindred",
+      "title": "Nobody",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 105.4,
+      "recent_minutes": 11.8
+    },
+    {
+      "artist": "Slipknot",
+      "title": "The Devil In I",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 56.9,
+      "recent_minutes": 11.5
+    },
+    {
+      "artist": "I Prevail",
+      "title": "Scars",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 139.7,
+      "recent_minutes": 11.5
+    },
+    {
+      "artist": "A Day to Remember",
+      "title": "Mr Highways Thinking About The End",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 120.7,
+      "recent_minutes": 11.2
+    },
+    {
+      "artist": "Sleep Token",
+      "title": "Hypnosis",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 54.2,
+      "recent_minutes": 11.2
+    },
+    {
+      "artist": "Lø Spirit",
+      "title": "Good Enough",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 47.1,
+      "recent_minutes": 11.1
+    },
+    {
+      "artist": "Highly Suspect",
+      "title": "Serotonia",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 261.6,
+      "recent_minutes": 11.1
+    },
+    {
+      "artist": "Bullet For My Valentine",
+      "title": "Hand Of Blood",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 49.4,
+      "recent_minutes": 10.8
+    },
+    {
+      "artist": "Trivium",
+      "title": "Until The World Goes Cold",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 201.9,
+      "recent_minutes": 10.7
+    },
+    {
+      "artist": "Stone Sour",
+      "title": "Absolute Zero",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 101.3,
+      "recent_minutes": 10.6
+    },
+    {
+      "artist": "Bad Omens",
+      "title": "Dethrone",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 57.0,
+      "recent_minutes": 10.4
+    },
+    {
+      "artist": "Rishloo",
+      "title": "Feathergun In The Garden Of The Sun",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 117.3,
+      "recent_minutes": 10.2
+    },
+    {
+      "artist": "Pierce the Veil",
+      "title": "King For A Day",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 182.6,
+      "recent_minutes": 10.1
+    },
+    {
+      "artist": "Gojira",
+      "title": "Stranded",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 85.4,
+      "recent_minutes": 9.7
+    },
+    {
+      "artist": "Parkway Drive",
+      "title": "Carrion",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 72.2,
+      "recent_minutes": 9.4
+    },
+    {
+      "artist": "I Prevail",
+      "title": "Body Bag",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 82.9,
+      "recent_minutes": 9.3
+    },
+    {
+      "artist": "Palaye Royale",
+      "title": "Lonely",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 98.1,
+      "recent_minutes": 9.3
+    },
+    {
+      "artist": "Opeth",
+      "title": "Bleak",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 49.0,
+      "recent_minutes": 9.2
+    },
+    {
+      "artist": "A Day To Remember",
+      "title": "The Downfall Of Us All",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 15.3,
+      "recent_minutes": 9.0
+    },
+    {
+      "artist": "Pierce the Veil",
+      "title": "Bulls In The Bronx",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 168.1,
+      "recent_minutes": 8.9
+    },
+    {
+      "artist": "Bullet For My Valentine",
+      "title": "Scream Aim Fire",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 41.2,
+      "recent_minutes": 8.9
+    },
+    {
+      "artist": "Alter Bridge",
+      "title": "Blackbird",
+      "sources": [
+        "Songsterr",
+        "Ultimate Guitar"
+      ],
+      "minutes": 132.8,
+      "recent_minutes": 8.0
+    },
+    {
+      "artist": "Motionless In White",
+      "title": "/c0de",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 14.6,
+      "recent_minutes": 8.0
+    },
+    {
+      "artist": "Opeth",
+      "title": "The Lotus Eater",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 42.7,
+      "recent_minutes": 7.9
+    },
+    {
+      "artist": "Papa Roach",
+      "title": "Last Resort",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 35.2,
+      "recent_minutes": 7.8
+    },
+    {
+      "artist": "Disturbed",
+      "title": "Inside The Fire",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 143.7,
+      "recent_minutes": 7.8
+    },
+    {
+      "artist": "Sleep Theory",
+      "title": "Gravity",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 11.7,
+      "recent_minutes": 7.8
+    },
+    {
+      "artist": "Bring Me The Horizon",
+      "title": "Kool-Aid",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 116.2,
+      "recent_minutes": 7.7
+    },
+    {
+      "artist": "Linkin Park",
+      "title": "Given Up",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 53.7,
+      "recent_minutes": 7.6
+    },
+    {
+      "artist": "LANDMVRKS",
+      "title": "Lost In A Wave",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 24.7,
+      "recent_minutes": 7.5
+    },
+    {
+      "artist": "Trivium",
+      "title": "Kirisute Gomen",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 15.6,
+      "recent_minutes": 7.3
+    },
+    {
+      "artist": "Slipknot",
+      "title": "Wait And Bleed",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 40.0,
+      "recent_minutes": 7.2
+    },
+    {
+      "artist": "Linkin Park",
+      "title": "Crawling",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 97.6,
+      "recent_minutes": 7.0
+    },
+    {
+      "artist": "Sleep Token",
+      "title": "The Summoning",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 344.4,
+      "recent_minutes": 6.7
+    },
+    {
+      "artist": "Annisokay",
+      "title": "Never Enough",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 26.8,
+      "recent_minutes": 6.7
+    },
+    {
+      "artist": "Colter Wall",
+      "title": "Sleeping On The Blacktop",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 76.6,
+      "recent_minutes": 6.4
+    },
+    {
+      "artist": "Trivium",
+      "title": "Built To Fall",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 141.5,
+      "recent_minutes": 6.3
+    },
+    {
+      "artist": "Gojira",
+      "title": "Silvera",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 127.7,
+      "recent_minutes": 6.3
+    },
+    {
+      "artist": "Coheed and Cambria",
+      "title": "Welcome Home",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 167.0,
+      "recent_minutes": 6.2
+    },
+    {
+      "artist": "Sleep Theory",
+      "title": "III",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 6.1,
+      "recent_minutes": 6.1
+    },
+    {
+      "artist": "Opeth",
+      "title": "Harvest",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 80.4,
+      "recent_minutes": 6.0
+    },
+    {
+      "artist": "Malevolence",
+      "title": "Keep Your Distance",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 61.1,
+      "recent_minutes": 5.7
+    },
+    {
+      "artist": "Killswitch Engage",
+      "title": "My Curse",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 80.9,
+      "recent_minutes": 5.7
+    },
+    {
+      "artist": "Black Veil Brides",
+      "title": "Bleeders",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 9.8,
+      "recent_minutes": 5.3
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Hail To The King",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 59.2,
+      "recent_minutes": 5.3
+    },
+    {
+      "artist": "Bon Jovi",
+      "title": "Wanted Dead Or Alive",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 14.1,
+      "recent_minutes": 5.2
+    },
+    {
+      "artist": "Blue Öyster Cult",
+      "title": "Dont Fear The Reaper",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 5.2,
+      "recent_minutes": 5.2
+    },
+    {
+      "artist": "Ghost",
+      "title": "Kaisarion",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 77.6,
+      "recent_minutes": 5.0
+    },
+    {
+      "artist": "Disturbed",
+      "title": "Stricken",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 67.1,
+      "recent_minutes": 4.9
+    },
+    {
+      "artist": "Pantera",
+      "title": "Cemetery Gates",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 171.2,
+      "recent_minutes": 4.9
+    },
+    {
+      "artist": "Five Finger Death Punch",
+      "title": "Wrong Side Of Heaven",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 27.0,
+      "recent_minutes": 4.8
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Scream",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 50.8,
+      "recent_minutes": 4.8
+    },
+    {
+      "artist": "Unlike Pluto",
+      "title": "Jolt",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 97.6,
+      "recent_minutes": 4.7
+    },
+    {
+      "artist": "Slipknot",
+      "title": "Sulfur",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 22.5,
+      "recent_minutes": 4.6
+    },
+    {
+      "artist": "A Perfect Circle",
+      "title": "Pet",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 21.2,
+      "recent_minutes": 4.6
+    },
+    {
+      "artist": "Bring Me The Horizon",
+      "title": "Dehumanized",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 4.5,
+      "recent_minutes": 4.5
+    },
+    {
+      "artist": "Alter Bridge",
+      "title": "Metalingus",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 48.0,
+      "recent_minutes": 4.3
+    },
+    {
+      "artist": "Korn",
+      "title": "Freak On A Leash",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 26.7,
+      "recent_minutes": 4.3
+    },
+    {
+      "artist": "Gojira",
+      "title": "L'enfant Sauvage",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 43.3,
+      "recent_minutes": 4.3
+    },
+    {
+      "artist": "Bring Me The Horizon",
+      "title": "Top 10 Statues That Cried Blood",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 31.6,
+      "recent_minutes": 4.2
+    },
+    {
+      "artist": "Colter Wall",
+      "title": "The Devil Wears A Suit And Tie",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 146.9,
+      "recent_minutes": 4.2
+    },
+    {
+      "artist": "Black Veil Brides",
+      "title": "Hallelujah",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 4.2,
+      "recent_minutes": 4.2
+    },
+    {
+      "artist": "A Perfect Circle",
+      "title": "The Outsider",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 33.1,
+      "recent_minutes": 4.1
+    },
+    {
+      "artist": "Asking Alexandria",
+      "title": "Moving On",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 25.3,
+      "recent_minutes": 4.0
+    },
+    {
+      "artist": "The Fray",
+      "title": "How To Save A Life",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 64.0,
+      "recent_minutes": 3.9
+    },
+    {
+      "artist": "Trivium",
+      "title": "The Defiant",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 119.1,
+      "recent_minutes": 3.9
+    },
+    {
+      "artist": "Bring Me The Horizon",
+      "title": "Empire Let Them Sing",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 129.4,
+      "recent_minutes": 3.8
+    },
+    {
+      "artist": "In Flames",
+      "title": "I Am Above",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 120.2,
+      "recent_minutes": 3.8
+    },
+    {
+      "artist": "Sleeping With Sirens",
+      "title": "If You Cant Hang",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 16.4,
+      "recent_minutes": 3.7
+    },
+    {
+      "artist": "Rise Against",
+      "title": "Re-Education (Through Labor)",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 30.0,
+      "recent_minutes": 3.7
+    },
+    {
+      "artist": "Knocked Loose",
+      "title": "Counting Worms",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 20.0,
+      "recent_minutes": 3.6
+    },
+    {
+      "artist": "The Word Alive",
+      "title": "Trapped",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 173.2,
+      "recent_minutes": 3.5
+    },
+    {
+      "artist": "Linkin Park",
+      "title": "Heavy Is the Crown",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 6.4,
+      "recent_minutes": 3.5
+    },
+    {
+      "artist": "Disturbed",
+      "title": "Decadence",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 15.0,
+      "recent_minutes": 3.4
+    },
+    {
+      "artist": "Bring Me The Horizon",
+      "title": "The House Of Wolves",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 179.4,
+      "recent_minutes": 3.4
+    },
+    {
+      "artist": "Bad Omens",
+      "title": "Reprise (The Sound Of The End)",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 36.4,
+      "recent_minutes": 3.4
+    },
+    {
+      "artist": "Linkin Park",
+      "title": "Faint",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 19.6,
+      "recent_minutes": 2.9
+    },
+    {
+      "artist": "Three Days Grace",
+      "title": "Animal I Have Become",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 31.6,
+      "recent_minutes": 2.9
+    },
+    {
+      "artist": "Tallah",
+      "title": "Overconfidence",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 86.3,
+      "recent_minutes": 2.9
+    },
+    {
+      "artist": "Disturbed",
+      "title": "Ten Thousand Fists",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 34.2,
+      "recent_minutes": 2.6
+    },
+    {
+      "artist": "Dream Theater",
+      "title": "As I Am",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 128.5,
+      "recent_minutes": 2.3
+    },
+    {
+      "artist": "Sleep Token",
+      "title": "Granite",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 110.5,
+      "recent_minutes": 1.8
+    },
+    {
+      "artist": "Poets of the Fall",
+      "title": "Carnival Of Rust",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 6.5,
+      "recent_minutes": 1.8
+    },
+    {
+      "artist": "Slipknot",
+      "title": "Psychosocial",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 28.5,
+      "recent_minutes": 1.8
+    },
+    {
+      "artist": "Slipknot",
+      "title": "Dead Memories",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 6.3,
+      "recent_minutes": 1.7
+    },
+    {
+      "artist": "Trivium",
+      "title": "In Waves",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 86.4,
+      "recent_minutes": 1.0
+    },
+    {
+      "artist": "Rage Against The Machine",
+      "title": "Killing In The Name",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 42.3,
+      "recent_minutes": 0.8
+    },
+    {
+      "artist": "Firelake",
+      "title": "Dirge For The Planet",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.8,
+      "recent_minutes": 0.8
+    },
+    {
+      "artist": "Lamb of God",
+      "title": "Laid To Rest",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 54.6,
+      "recent_minutes": 0.8
+    },
+    {
+      "artist": "Alter Bridge",
+      "title": "Watch Over You",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 51.7,
+      "recent_minutes": 0.6
+    },
+    {
+      "artist": "Chris Isaak",
+      "title": "Wicked Game",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.5,
+      "recent_minutes": 0.5
+    },
+    {
+      "artist": "Queens Of The Stone Age",
+      "title": "No One Knows",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 34.9,
+      "recent_minutes": 0.4
+    },
+    {
+      "artist": "Dire Straits",
+      "title": "Sultans Of Swing",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 105.0,
+      "recent_minutes": 0.3
+    },
+    {
+      "artist": "Trivium",
+      "title": "The Wretchedness Inside",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 53.8,
+      "recent_minutes": 0.3
+    },
+    {
+      "artist": "Bullet For My Valentine",
+      "title": "Waking The Demon",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 36.1,
+      "recent_minutes": 0.2
+    },
+    {
+      "artist": "Opeth",
+      "title": "Master's Apprentices",
+      "sources": [
+        "Songsterr",
+        "Ultimate Guitar"
+      ],
+      "minutes": 27.9,
+      "recent_minutes": 0.2
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Set Me Free",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 43.3,
+      "recent_minutes": 0.1
+    },
+    {
+      "artist": "Five Finger Death Punch",
+      "title": "Bad Company",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 4.8,
+      "recent_minutes": 0.1
+    },
+    {
+      "artist": "Måneskin",
+      "title": "Beggin",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 48.7,
+      "recent_minutes": 0.1
+    },
+    {
+      "artist": "Opeth",
+      "title": "Ghost Of Perdition",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 140.4,
+      "recent_minutes": 0.1
+    },
+    {
+      "artist": "Palaye Royale",
+      "title": "Little Bastards",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 56.0,
+      "recent_minutes": 0.1
+    },
+    {
+      "artist": "Architects",
+      "title": "Royal Beggars",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 129.1,
+      "recent_minutes": 0.1
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Nightmare",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 162.7,
+      "recent_minutes": 0.1
+    },
+    {
+      "artist": "System of a Down",
+      "title": "B.Y.O.B.",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 3.8,
+      "recent_minutes": 0.1
+    },
+    {
+      "artist": "Metallica",
+      "title": "No Leaf Clover",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Shawn James",
+      "title": "Burn The Witch",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 144.8,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Ed Sheeran",
+      "title": "The A Team",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 46.4,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Francisco Tárrega",
+      "title": "Moonlight Sonata",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Johann Pachelbel",
+      "title": "Canon In D",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Ferdinando Carulli",
+      "title": "Opus 241 No 18 - Andante In A Minor",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Francisco Tárrega",
+      "title": "Capricho Arabe",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Rodrigo Amarante",
+      "title": "Tuyo",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Trivium",
+      "title": "What The Dead Men Say",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 136.7,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Victim",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "The Rolling Stones",
+      "title": "Paint It Black",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 8.9,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "John Butler Trio",
+      "title": "Ocean",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Blind Guardian",
+      "title": "The Bards Song - In The Forest",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Trivium",
+      "title": "Down From The Sky",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 13.2,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Knocked Loose",
+      "title": "Suffocate",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Lynyrd Skynyrd",
+      "title": "Simple Man",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 11.9,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Creed",
+      "title": "One Last Breath",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 16.3,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Misc Soundtrack",
+      "title": "Deliverance - Dueling Banjos",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Pearl Jam",
+      "title": "Even Flow",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 9.7,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Opeth",
+      "title": "I Feel The Dark",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 73.3,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Mastodon",
+      "title": "Oblivion",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 2.1,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Children Of Bodom",
+      "title": "Are You Dead Yet",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.3,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Misc Soundtrack",
+      "title": "Twisters - Aint No Love In Oklahoma",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Deftones",
+      "title": "Sextape",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 1.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Disturbed",
+      "title": "The Vengeful One",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 33.1,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Motionless In White",
+      "title": "Abigail",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 2.9,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Jamie N Commons",
+      "title": "Lead Me Home",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Fink",
+      "title": "Warm Shadow",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 9.9,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Queens Of The Stone Age",
+      "title": "Song For The Dead",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 42.4,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Misc Cartoons",
+      "title": "Arcane League Of Legends - The Line",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Scorpions",
+      "title": "Send Me An Angel",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Scorpions",
+      "title": "Still Loving You",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Scorpions",
+      "title": "Wind Of Change",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Coheed and Cambria",
+      "title": "Mother Superior",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Metallica",
+      "title": "The Unforgiven",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 4.6,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Metallica",
+      "title": "Bleeding Me",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 19.9,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "3 Doors Down",
+      "title": "Here Without You",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Critical Acclaim",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 10.8,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Opeth",
+      "title": "Demon Of The Fall",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 6.2,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Porcupine Tree",
+      "title": "The Sound Of Muzak",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 5.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Porcupine Tree",
+      "title": "Open Car",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 3.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Poets of the Fall",
+      "title": "Late Goodbye",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Linkin Park",
+      "title": "Final Masquerade",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 13.2,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Bring Me The Horizon",
+      "title": "Sugar Honey Ice And Tea",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Opeth",
+      "title": "Marrow Of The Earth",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 5.4,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Shinedown",
+      "title": "45",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 31.7,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Ghost",
+      "title": "Mummy Dust",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Escape The Fate",
+      "title": "This War Is Ours",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Parkway Drive",
+      "title": "Wild Eyes",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 41.6,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Parkway Drive",
+      "title": "Prey",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 58.6,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Misc Computer Games",
+      "title": "The Last Of Us Part Ii - Take On Me",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Sting",
+      "title": "Shape Of My Heart",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Hurt",
+      "title": "Sweet Delilah",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Metallica",
+      "title": "One",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 21.4,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Metallica",
+      "title": "The Call Of Ktulu",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Metallica",
+      "title": "The Unforgiven Ii",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 33.4,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Five Finger Death Punch",
+      "title": "Blue On Black",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.8,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Five Finger Death Punch",
+      "title": "Wash It All Away",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 11.6,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Tokio Hotel",
+      "title": "Monsoon",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Ed Sheeran",
+      "title": "Castle On The Hill",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 51.1,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Ed Sheeran",
+      "title": "Bad Habits",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 14.1,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Chris Cornell",
+      "title": "Billie Jean",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Måneskin",
+      "title": "Gossip",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Opeth",
+      "title": "Benighted",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Front Porch Step",
+      "title": "Drown",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 110.8,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "a-ha",
+      "title": "Take On Me",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 6.4,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Panic! At the Disco",
+      "title": "The Ballad Of Mona Lisa",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Shinedown",
+      "title": "Simple Man",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Metallica",
+      "title": "The Memory Remains",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.2,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Bring Me The Horizon",
+      "title": "Chelsea Smile",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 17.2,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Misc Computer Games",
+      "title": "Cyberpunk 2077 - A Like Supreme",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Fleetwood Mac",
+      "title": "Landslide",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Ghost",
+      "title": "Mary On A Cross",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Eric Clapton",
+      "title": "Layla",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Black Sabbath",
+      "title": "Paranoid",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 11.2,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Fall Out Boy",
+      "title": "Sugar Were Going Down",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Savage Garden",
+      "title": "To The Moon And Back",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "The Bangles",
+      "title": "Eternal Flame",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Kansas",
+      "title": "Carry On Wayward Son",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 141.8,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Pantera",
+      "title": "5 Minutes Alone",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 36.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Led Zeppelin",
+      "title": "Kashmir",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Opeth",
+      "title": "The Grand Conjuration",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 24.8,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Paramore",
+      "title": "Misery Business",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 31.1,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Stone Sour",
+      "title": "Through Glass",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 20.8,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Motörhead",
+      "title": "Ace Of Spades",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 2.7,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "So Far Away",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 32.9,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Владо Димов",
+      "title": "Виждаш Ли",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Vlado Dimov",
+      "title": "Vijdash Li",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Alice Cooper",
+      "title": "Poison",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 6.7,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Deftones",
+      "title": "Be Quiet And Drive Far Away",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 11.8,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Deftones",
+      "title": "My Own Summer Shove It",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 7.2,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Misc Computer Games",
+      "title": "The Last Of Us - Main Theme",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Billy Idol",
+      "title": "Speed",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Annihilator",
+      "title": "Crystal Ann",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 2.4,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Foo Fighters",
+      "title": "Everlong",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 6.6,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Fleetwood Mac",
+      "title": "The Chain",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Pantera",
+      "title": "Im Broken",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 55.7,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Shinedown",
+      "title": "Monsters",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 92.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Ghost",
+      "title": "Ritual",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 31.3,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "The Beatles",
+      "title": "Here Comes The Sun",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Parkway Drive",
+      "title": "Darker Still",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 130.9,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Van Halen",
+      "title": "Aint Talkin Bout Love",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Parkway Drive",
+      "title": "The Greatest Fear",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 95.3,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Megadeth",
+      "title": "Tornado Of Souls",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "The Beatles",
+      "title": "Blackbird",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Architects",
+      "title": "Holy Hell",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Bring Me the Horizon",
+      "title": "When The Partys Over",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Nickelback",
+      "title": "Trying Not To Love You",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "System Of A Down",
+      "title": "Toxicity",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 11.1,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Opeth",
+      "title": "Heir Apparent",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 38.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Parkway Drive",
+      "title": "Horizons",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Parkway Drive",
+      "title": "Idols And Anchors",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 6.6,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Slipknot",
+      "title": "Nomadic",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 23.9,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "In Flames",
+      "title": "Zombie Inc",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Billie Eilish",
+      "title": "Lovely",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Welcome To The Family",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 25.2,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Ghost",
+      "title": "Rats",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 143.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Ghost",
+      "title": "Call Me Little Sunshine",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 175.7,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Parkway Drive",
+      "title": "Frostbite",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Unholy Confessions",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 27.1,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Dear God",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 15.3,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Metallica",
+      "title": "Nothing Else Matters",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 22.1,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Beartooth",
+      "title": "The Lines",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 90.5,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Killswitch Engage",
+      "title": "Holy Diver",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 25.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Gojira",
+      "title": "Toxic Garbage Island",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 3.9,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Of Mice & Men",
+      "title": "Second And Sebring",
+      "sources": [
+        "Songsterr",
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Skillet",
+      "title": "Whispers In The Dark",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Opeth",
+      "title": "Coil",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 15.4,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Metallica",
+      "title": "Battery",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 5.2,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Black Veil Brides",
+      "title": "Perfect Weapon",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 51.5,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Wolfmother",
+      "title": "Woman",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.1,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Wolfmother",
+      "title": "Joker And The Thief",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 35.6,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Metallica",
+      "title": "The Four Horsemen",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "God Hates Us",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 5.9,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Opeth",
+      "title": "Ending Credits",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 7.2,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Escape The Fate",
+      "title": "10 Miles Wide",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 4.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Ghost",
+      "title": "Year Zero",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 10.8,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Parkway Drive",
+      "title": "Dead Mans Chest",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 3.7,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Parkway Drive",
+      "title": "Dark Days",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 12.3,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Parkway Drive",
+      "title": "Karma",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 3.8,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Parkway Drive",
+      "title": "The River",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 6.1,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Ghost",
+      "title": "Cirice",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 70.3,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Bring Me The Horizon",
+      "title": "Kingslayer",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Opeth",
+      "title": "Face Of Melinda",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Opeth",
+      "title": "Patterns In The Ivy",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Black Sabbath",
+      "title": "War Pigs",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 33.4,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Metallica",
+      "title": "Blackened",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 5.8,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Opeth",
+      "title": "To Bid You Farewell",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 25.2,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Opeth",
+      "title": "Harlequin Forest",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Buried Alive",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 37.4,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Gojira",
+      "title": "Remembrance",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 9.1,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Eagles",
+      "title": "Hotel California",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Metallica",
+      "title": "The Day That Never Comes",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 10.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Trivium",
+      "title": "Pull Harder On The Strings Of Your Martyr",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 17.9,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Alter Bridge",
+      "title": "Broken Wings",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 14.9,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Slash",
+      "title": "Anastasia",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 17.4,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Whitesnake",
+      "title": "Still Of The Night",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Metallica",
+      "title": "Enter Sandman",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 43.8,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Iron Maiden",
+      "title": "Wasting Love",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Almost Easy",
+      "sources": [
+        "Ultimate Guitar",
+        "Songsterr"
+      ],
+      "minutes": 15.7,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Disturbed",
+      "title": "Another Way To Die",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 6.3,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Ghost",
+      "title": "Faith",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 16.4,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Led Zeppelin",
+      "title": "Stairway To Heaven",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Like A Storm",
+      "title": "The Devil Inside",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 209.1,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Misc Computer Games",
+      "title": "Warbringers - Jaina Daughter Of The Sea",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Metallica",
+      "title": "Sad But True",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 5.5,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Elvis Presley",
+      "title": "Cant Help Falling In Love",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Frank Sinatra",
+      "title": "Fly Me To The Moon",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Ghost",
+      "title": "He Is",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 16.1,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Slayer",
+      "title": "Raining Blood",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 21.1,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Disturbed",
+      "title": "The Sound Of Silence",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 47.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Metallica",
+      "title": "Master Of Puppets",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 33.7,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Metallica",
+      "title": "Fade To Black",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Metallica",
+      "title": "Welcome Home Sanitarium",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "AC/DC",
+      "title": "Back In Black",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 4.3,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Eternal Tears of Sorrow",
+      "title": "The River Flows Frozen",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Dark Tranquillity",
+      "title": "Insanitys Crescendo",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Pantera",
+      "title": "Domination",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Lord Belial",
+      "title": "Forlorn In Silence",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Mason Williams",
+      "title": "Classical Gas",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Finntroll",
+      "title": "Rk",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Blinded In Chains",
+      "sources": [
+        "Ultimate Guitar"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "John Butler Trio",
+      "title": "Ocean Live",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Opeth",
+      "title": "Porcelain Heart",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 28.1,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Opeth",
+      "title": "Blackwater Park",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 49.5,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Iron Maiden",
+      "title": "The Trooper",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Unknown",
+      "title": "Hans Zimmer - Interstellar (Acoustic)",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Blind Guardian",
+      "title": "The Bards Song",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Ozzy Osbourne",
+      "title": "No More Tears",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Eric Clapton",
+      "title": "Layla (Acoustic)",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Plain White T's",
+      "title": "Hey There Delilah",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 8.4,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "A-Ha",
+      "title": "Take On Me (MTV Unplugged)",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Asking Alexandria",
+      "title": "Where Did It Go?",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 109.8,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Myrath",
+      "title": "Believer",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 15.7,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Bring Me The Horizon",
+      "title": "Pray For Plagues",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 8.4,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Knocked Loose",
+      "title": "Slaughterhouse 2 (ft. Chris Motionless)",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Poppy",
+      "title": "they’re all around us",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 27.6,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Knocked Loose",
+      "title": "Slaughterhouse 2",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Myrath",
+      "title": "Merciless Times",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 23.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Trivium",
+      "title": "Catastrophist",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 55.2,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Dream Theater",
+      "title": "Wither",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 10.1,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "This Means War",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.1,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Opeth",
+      "title": "Deliverance",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 73.4,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Metallica",
+      "title": "Creeping Death",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Led Zeppelin",
+      "title": "Immigrant Song",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Opeth",
+      "title": "Eternal Rains Will Come",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 26.2,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Five Finger Death Punch",
+      "title": "Lift Me Up",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Muse",
+      "title": "Supremacy",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Currents",
+      "title": "Lett Me Leave",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Currents",
+      "title": "The Place I Feel Safest",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Eskimo Callboy",
+      "title": "Hypa Hypa",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Black Veil Brides",
+      "title": "Coffin",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 38.7,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Black Veil Brides",
+      "title": "Shadows Die",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.2,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Black Veil Brides",
+      "title": "perfect weapon drop c",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Seraphim",
+      "title": "Anguish",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 80.4,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Of Mice And Men",
+      "title": "Ohioisonfire",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Of Mice And Men",
+      "title": "O.G. Loko",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Of Mice & Men",
+      "title": "You Make Me Sick",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 84.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Slipknot",
+      "title": "Left Behind",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Slipknot",
+      "title": "All Out Life",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 85.4,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Asking Alexandria",
+      "title": "The Death Of Me",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 25.1,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Box Of Spirits",
+      "title": "Holy Roller",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Limp Bizkit",
+      "title": "Boiler",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "All That Remains",
+      "title": "What If I Was Nothing",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 4.6,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Myrath",
+      "title": "Desert Call",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Alter Bridge",
+      "title": "Cry Of Achilles",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 18.9,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Breaking Benjamin",
+      "title": "The Diary Of Jane",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 7.9,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Black Veil Brides",
+      "title": "Rebel Love Song",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 9.8,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Alice in Chains",
+      "title": "Them Bones",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    },
+    {
+      "artist": "Breaking Benjamin",
+      "title": "So Cold",
+      "sources": [
+        "Songsterr"
+      ],
+      "minutes": 0.0,
+      "recent_minutes": 0.0
+    }
+  ],
+  "saved_artist_counts": [
+    [
+      "Opeth",
+      21
+    ],
+    [
+      "Metallica",
+      18
+    ],
+    [
+      "Avenged Sevenfold",
+      15
+    ],
+    [
+      "Parkway Drive",
+      12
+    ],
+    [
+      "Bring Me The Horizon",
+      11
+    ],
+    [
+      "Trivium",
+      11
+    ],
+    [
+      "Slipknot",
+      10
+    ],
+    [
+      "Ghost",
+      10
+    ],
+    [
+      "Linkin Park",
+      8
+    ],
+    [
+      "Disturbed",
+      7
+    ],
+    [
+      "Black Veil Brides",
+      7
+    ],
+    [
+      "Sleep Token",
+      6
+    ],
+    [
+      "Architects",
+      6
+    ],
+    [
+      "Bad Omens",
+      5
+    ],
+    [
+      "Of Mice & Men",
+      5
+    ],
+    [
+      "Gojira",
+      5
+    ],
+    [
+      "Alter Bridge",
+      5
+    ],
+    [
+      "Five Finger Death Punch",
+      5
+    ],
+    [
+      "Death",
+      4
+    ],
+    [
+      "Deftones",
+      4
+    ],
+    [
+      "I Prevail",
+      4
+    ],
+    [
+      "Bullet For My Valentine",
+      4
+    ],
+    [
+      "Asking Alexandria",
+      4
+    ],
+    [
+      "Pantera",
+      4
+    ],
+    [
+      "Knocked Loose",
+      4
+    ],
+    [
+      "Misc Computer Games",
+      4
+    ],
+    [
+      "The Plot In You",
+      3
+    ],
+    [
+      "Highly Suspect",
+      3
+    ],
+    [
+      "Three Days Grace",
+      3
+    ],
+    [
+      "LANDMVRKS",
+      3
+    ]
+  ],
+  "method": "Music rows only. Sum ms_played, including partial plays; not completed-play counts. Recent = 365 days ending at final exported music event. Saved rows deduplicated by case/punctuation, ampersand/and and UG version suffix. Song matches otherwise exact normalized artist/title; live/remaster and naming variants may remain unmatched. Saved tabs indicate interest, not demonstrated proficiency. PDFs used as historical corroboration, not added as new favorites. UG screenshot shows 312, JSON contains 311 rows; count discrepancy unresolved."
+}
