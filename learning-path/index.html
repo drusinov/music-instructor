@@ -1251,10 +1251,8 @@ function scaleDegreeLetters(collection,count){if(count===5&&collection==='pent')
 function spelledScaleNote(degree,scale,root=state.root,collection='ionian'){const degrees=scaleDegreeLetters(collection,scale.length);return spellDiatonicPitch(root,degrees[degree],root+scale[degree]);}
 function spellFromScale(root,pc,scale,collection='ionian'){
  const target=pcOf(pc),exact=scale.findIndex((offset,i)=>pcOf(root+offset)===target);if(exact>=0)return spelledScaleNote(exact,scale,root,collection);
- const degrees=scaleDegreeLetters(collection,scale.length),candidates=[];
- for(let i=0;i<scale.length;i++){const base=pcOf(root+scale[i]);if(pcOf(base+1)===target){const next=i+1<scale.length?degrees[i+1]:degrees[0]+7;candidates.push(spellDiatonicPitch(root,next,target));}if(pcOf(base-1)===target)candidates.push(spellDiatonicPitch(root,degrees[i],target));}
- if(candidates.length){const notes=scale.map((offset,i)=>spelledScaleNote(i,scale,root,collection)),flats=notes.filter(x=>x.includes('♭')).length,sharps=notes.filter(x=>x.includes('♯')).length,preferFlat=flats>sharps;return candidates.find(x=>preferFlat?x.includes('♭'):x.includes('♯'))||candidates[0];}
- return shortNames[target];
+ const notes=scale.map((offset,i)=>spelledScaleNote(i,scale,root,collection)),flats=notes.filter(x=>x.includes('♭')).length,sharps=notes.filter(x=>x.includes('♯')).length,enharmonics=names[target].split('/');
+ return enharmonics.length===2&&flats>sharps?enharmonics[1]:enharmonics[0]||shortNames[target];
 }
 function chordDegreeForInterval(interval){const octave=Math.floor(interval/12),pc=pcOf(interval),degree=pc===0?0:pc<=2?1:pc<=4?2:pc===5?3:pc<=8?4:pc===9?5:6;return octave*7+degree;}
 function chordToneRole(interval){const pc=pcOf(interval),octave=Math.floor(interval/12);if(pc===0)return'root';if(pc===2)return octave?'ninth':'major second';if(pc===3)return'minor third';if(pc===4)return'major third';if(pc===5)return'perfect fourth';if(pc===6)return'diminished fifth';if(pc===7)return'perfect fifth';if(pc===8)return'augmented fifth';if(pc===9)return'major sixth';if(pc===10)return'minor seventh';if(pc===11)return'major seventh';return intervalNames[pc];}
