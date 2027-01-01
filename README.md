@@ -11,7 +11,7 @@ no build needed to use it. `learning-path/COURSE.md` is the same material in rea
 
 - **A baseline check** — six strands, each with a question that has a right answer and a
   thing to try on the guitar. It suggests where to start and marks what you can skip.
-- **13 lessons** — from making one note groove through to writing something you can explain.
+- **14 lessons** — from making one note groove through to writing something you can explain.
   Nothing is locked; skip a lesson by passing its practical check.
 - **43 inline concept explainers** — click any highlighted term for a plain explanation, the
   guitar-specific framing, the misconception that catches people, and a button that opens
@@ -24,7 +24,7 @@ no build needed to use it. `learning-path/COURSE.md` is the same material in rea
 
 ```
 learning-path/     the app
-  course.js        13 lessons; [[concept]] markers link to the corpus
+  course.js        14 lessons; [[concept]] markers link to the corpus
   diagnostic.js    the baseline check
   app.js           behaviour
   index.template.html   markup, styles, 4 colour themes

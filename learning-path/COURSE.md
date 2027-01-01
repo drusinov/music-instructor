@@ -63,6 +63,20 @@ Connect pitches and intervals to the shape. Keep the technique you have. Add a w
 
 </details>
 
+### Exercises
+
+These are interactive in `index.html` — the app plays them, watches or listens, and marks them. Listed here so the written companion is complete.
+
+**Where are the notes, really?** — Eight notes on the two lowest strings. No counting up from the nut.
+
+This is a measurement, not a lesson. Answer fast or answer slowly, but do not work it out from the open string every time.
+
+<small>After Carter, Guitar Fretboard Mastery, p.12</small>
+
+**Is your pulse actually steady?** — Play quarter notes with the click for four bars. The app measures how far each attack lands from the beat. *(uses the microphone)*
+
+**Can you hear major against minor?** — Six chords, root moves each time. Major, minor, or neither?
+
 ## 1. Make one note groove
 
 **Why does the same riff feel heavy, rushed or flat?**
@@ -106,6 +120,30 @@ Choose 10–15 seconds of a recording. Tap the pulse first, then tap only the gu
 The underlying pulse. The attack shifts inside the pulse. A displaced attack is not a tempo change.
 
 </details>
+
+### Exercises
+
+These are interactive in `index.html` — the app plays them, watches or listens, and marks them. Listed here so the written companion is complete.
+
+**Write down what you hear** — A one-bar pattern in eighth notes. Rebuild it cell by cell.
+
+Say "1 and 2 and 3 and 4 and" along with the click. Mark where the low sound lands.
+
+<small>After Ellul, How to Read Music in 30 Days, p.8</small>
+
+**Play the offbeat without speeding up** — The second attack sits on the "and" after 2. Your job is to keep the other three where they were. *(uses the microphone)*
+
+**Leave a hole and come back on 1** — Play bar 1, rest bar 2, play bar 3, rest bar 4. Re-entry is the test. *(uses the microphone)*
+
+**Five minutes of one note** — The foot-and-hand routine, off the page and onto the guitar.
+
+1. Pick one note you can play muted and open. Set the click at 60.
+2. Two minutes: quarter notes, foot on every beat. Watch the foot, not the hand.
+3. One minute: play only on beats 2 and 4. The foot keeps all four.
+4. One minute: play only the "and" of each beat. The foot still keeps all four.
+5. One minute: alternate one bar of each of the three patterns without stopping.
+
+<small>After Ellul, How to Read Music in 30 Days, p.7</small>
 
 ## 2. Give the fretboard landmarks
 
@@ -151,6 +189,36 @@ It rose by a whole tone. Two frets are two semitones: a whole tone. Moving it do
 
 </details>
 
+### Exercises
+
+These are interactive in `index.html` — the app plays them, watches or listens, and marks them. Listed here so the written companion is complete.
+
+**E, G and A on the low strings** — The first landmarks, on strings 6 and 5, in whatever tuning your guitar is in now.
+
+Set your tuning in the fretboard lab first if you are not in standard — this drill reads your actual tuning.
+
+<small>After Carter, Guitar Fretboard Mastery, p.12</small>
+
+**Any note, any string** — Twelve rounds across every string you have, including the seventh if your tuning has one.
+
+<small>After Carter, Guitar Fretboard Mastery, p.13</small>
+
+**Name the fret I am pointing at** — The reverse direction, which is the harder one.
+
+**Play the note I name** — The app listens. Play it anywhere, any octave — it only checks the note. *(uses the microphone)*
+
+Let the note ring. The microphone needs about a seventh of a second of steady pitch before it will commit to a name.
+
+**The octave-shape route** — Learn two strings, then reach the rest with octave shapes instead of memorising four more.
+
+1. Name the dotted frets on string 6 out loud: 3, 5, 7, 9, 12. Play each one.
+2. Do the same on string 5. These two strings carry most of your riffing.
+3. Take any note on string 6. Find its octave two strings over and two frets up. Say both names.
+4. Repeat from string 5 to string 3. Same shape.
+5. Now the awkward one: from string 3 to string 1 the shape needs an extra fret, because of the G–B gap. Find three examples.
+
+<small>After Carter, Guitar Fretboard Mastery, p.13</small>
+
 ## 3. Hear what one note changes
 
 **What makes a power chord different from major or minor?**
@@ -194,6 +262,22 @@ Verified book example: the opening of Nothing Else Matters outlines E minor usin
 G. G is three semitones above E: its minor third. G♯ would give the major third.
 
 </details>
+
+### Exercises
+
+These are interactive in `index.html` — the app plays them, watches or listens, and marks them. Listed here so the written companion is complete.
+
+**Third, fifth, or something else** — Two notes, one after the other. Name the distance.
+
+<small>After Kolb, Music Theory for Guitarists, p.28</small>
+
+**Major, minor, or power chord** — Three notes at once, from a different root each time.
+
+**Play me a minor third** — Any root you like. Play it, then play the distance I ask for. The app checks the gap, not the notes. *(uses the microphone)*
+
+This one does not care what tuning you are in or where you play it — only that the distance is right.
+
+**Find the third of the chord** — Given a root, find its minor third, major third and fifth on the neck.
 
 ## 4. See the chord inside the grip
 
@@ -239,6 +323,20 @@ E minor in first inversion. E–G–B defines E minor. Putting its third G in th
 
 </details>
 
+### Exercises
+
+These are interactive in `index.html` — the app plays them, watches or listens, and marks them. Listed here so the written companion is complete.
+
+**Build the triad, choose the bass** — Three strings, three notes, and the app checks which one you put at the bottom.
+
+<small>After Kolb, Music Theory for Guitarists, p.41</small>
+
+**Which chord has no third** — Major, minor, sus2 and sus4, from a random root.
+
+**Which chord tone is that?** — A fret is marked. Say what it is relative to the root — root, third or fifth.
+
+**Same chord, higher up** — Find the notes of E minor above the fifth fret, one at a time.
+
 ## 5. Find home in a progression
 
 **Why can several different chords feel as though they belong together?**
@@ -282,6 +380,20 @@ Choose a small repeated chord section from a saved song. Write the chord names f
 Listen to emphasis, resolution and phrase endings. The collection is shared. Musical behavior establishes the center; sometimes a short excerpt remains ambiguous.
 
 </details>
+
+### Exercises
+
+These are interactive in `index.html` — the app plays them, watches or listens, and marks them. Listed here so the written companion is complete.
+
+**Which loop was that** — Four-chord loops, transposed to a random key each time.
+
+<small>After Kolb, Music Theory for Guitarists, p.19</small>
+
+**Build the chords of the key** — The diatonic chords of E minor, one at a time, from their notes.
+
+**Degrees of the key, not note names** — Find the 4th, 5th and ♭7th of E — the notes the other chords are built on.
+
+**Major or minor, seven times** — Every chord in a minor key is one or the other. Sort them by ear alone.
 
 ## 6. Make the solo follow the chords
 
@@ -327,6 +439,28 @@ Yes: C is the new chord’s root. The scale is a tool, not a fence. The current 
 
 </details>
 
+### Exercises
+
+These are interactive in `index.html` — the app plays them, watches or listens, and marks them. Listed here so the written companion is complete.
+
+**Land on a chord tone** — Over E minor and over C, find a note that belongs to the chord that is sounding.
+
+**Wider intervals** — Sixths, sevenths and the octave, on top of the thirds and fifths.
+
+<small>After Kolb, Music Theory for Guitarists, p.28</small>
+
+**Play the degree, not the fret** — The app names a scale degree of E. You find and play it. *(uses the microphone)*
+
+**Three notes, ten phrases** — Phrasing practice with a deliberately tiny vocabulary.
+
+1. Put on a slow Em–C loop, or use the backing in the harmony lab.
+2. Choose three notes only: E, G and B. Nothing else for the whole exercise.
+3. Play ten separate phrases. Each must end, then leave a full bar of silence.
+4. Every phrase ends on a note belonging to the chord playing at that moment.
+5. Last two: keep the rhythm identical and change only the final note.
+
+<small>After Kolb, Music Theory for Guitarists, p.65</small>
+
 ## 7. Count the riff, not the difficulty
 
 **Is this rhythm unusual, or just accented in an unusual place?**
@@ -370,6 +504,22 @@ The book’s Nothing Else Matters opening is explicitly in 6/8 (PDF 59), with a 
 No: the total can fit 4/4. 3+3+2 totals eight eighth-notes, exactly the duration of a 4/4 bar.
 
 </details>
+
+### Exercises
+
+These are interactive in `index.html` — the app plays them, watches or listens, and marks them. Listed here so the written companion is complete.
+
+**Sixteenths, written down** — One bar of sixteenth notes. Four of the sixteen cells are missing.
+
+Say "1 e and a 2 e and a" with the click. Do not speed up to fill the gaps.
+
+<small>After Ellul, How to Read Music in 30 Days, p.9</small>
+
+**3 + 3 + 2, still in four** — Accents on cells 1, 4 and 7 of eight. The bar has not changed length. *(uses the microphone)*
+
+**6/8, not 3/4** — Six cells, grouped in two threes. Write what you hear.
+
+**Play in 6/8** — Two groups of three, with the weight on cells 1 and 4. *(uses the microphone)*
 
 ## 8. Change color without changing everything
 
@@ -415,6 +565,18 @@ A minor third, G. Em(add9) is E–G–B plus F♯. Esus2 is E–F♯–B: the th
 
 </details>
 
+### Exercises
+
+These are interactive in `index.html` — the app plays them, watches or listens, and marks them. Listed here so the written companion is complete.
+
+**What was added** — Plain triads against coloured ones, from a random root.
+
+**Which seventh** — Major 7th, minor 7th and dominant 7th are three different moods.
+
+**Build the coloured chord** — Add the ninth or the seventh without losing the chord underneath.
+
+**Name the bass note** — A marked fret on the low strings. Slash chords are named after this note.
+
 ## 9. Give a riff a different shade
 
 **Can one changed note alter the character without moving home?**
@@ -458,6 +620,22 @@ Use a short riff as a listening question: what feels like home, and which nearby
 C becomes C♯. Dorian has a natural sixth relative to its root. E’s sixth is C♯, compared with C in natural minor.
 
 </details>
+
+### Exercises
+
+These are interactive in `index.html` — the app plays them, watches or listens, and marks them. Listed here so the written companion is complete.
+
+**Three shades of minor** — Natural minor, Dorian and Phrygian over the same drone, from a random root.
+
+<small>After Carter, Music Theory, p.61</small>
+
+**The bright ones** — Major, Lydian and Mixolydian. One note apart each time.
+
+<small>After Carter, Music Theory, p.54</small>
+
+**Find the note that changes the mode** — From E: the ♭2 of Phrygian, the natural 6 of Dorian, the ♭7 they share.
+
+**Minor 6th against minor 7th** — The Dorian sixth, heard inside a single chord.
 
 ## 10. Use tabs to check your ears
 
@@ -503,6 +681,27 @@ No, compare pitch and rhythm first. The same pitch can occur in several places o
 
 </details>
 
+### Exercises
+
+These are interactive in `index.html` — the app plays them, watches or listens, and marks them. Listed here so the written companion is complete.
+
+**Find by ear, confirm by name** — The app names nothing until you play. Hunt for the note it asks for, then check it. *(uses the microphone)*
+
+**Up, down, how far** — Intervals in both directions. Direction first, distance second.
+
+**Rhythm first, always** — Before pitches: get the rhythm of a fragment exactly right.
+
+**Transcribe two bars, the slow way** — The order that works: rhythm, contour, pitches, articulation.
+
+1. Choose two bars you already enjoy. Loop them. Do not open the tab yet.
+2. Tap only the rhythm until you can tap it with the recording twice in a row.
+3. Draw the contour in the air: up, down, repeated. No note names.
+4. Find the first note on the guitar by hunting. Then the rest, relative to it.
+5. Now open the tab. Note every place you disagree with it, and decide who is right.
+6. Play your version, then play one deliberate variation of it.
+
+<small>After Eschman, Teaching Music Theory, p.20</small>
+
 ## 11. Make an outside chord earn its place
 
 **Why can a chord outside the scale make the ending more convincing?**
@@ -547,6 +746,18 @@ D♯. D♯ lies one semitone below E. Raising D from B minor supplies that leadi
 
 </details>
 
+### Exercises
+
+These are interactive in `index.html` — the app plays them, watches or listens, and marks them. Listed here so the written companion is complete.
+
+**Which one pulls home** — The same progression with a minor v and with a dominant V7.
+
+**Pointing somewhere else** — A secondary dominant briefly aims at a chord that is not home.
+
+**Unstable chords by ear** — Diminished, augmented and dominant 7th all want to move. They do not sound alike.
+
+**Build the chord with the leading note** — B7 in E minor: find the D♯ that is a semitone under home.
+
 ## 12. Write something you can explain
 
 **Can you make musical choices instead of collecting more shapes?**
@@ -588,6 +799,71 @@ Choose two recordings as references for qualities such as space, density or cont
 <details><summary>Answer</summary>
 
 You can use it, explain it and change it intentionally. The destination is deliberate musical choice. The checkboxes only keep your place.
+
+</details>
+
+### Exercises
+
+These are interactive in `index.html` — the app plays them, watches or listens, and marks them. Listed here so the written companion is complete.
+
+**Write the eight bars** — One sitting, five decisions, nothing virtuosic.
+
+1. Decide the pulse and the tempo first. Set the click and leave it there.
+2. Write two bars of rhythm before choosing a single pitch.
+3. Choose a home note and one chord change. Two chords is enough.
+4. Write a four-note idea. Repeat it once exactly, then once changed.
+5. Make the contrast with something other than more notes: register, silence, a different bass, a softer attack.
+6. Record it. Write in your session note what each of the five decisions was and why.
+
+<small>After Eschman, Teaching Music Theory, p.24</small>
+
+**Play your own piece in time** — Set the grid and tempo to your piece, then play it against the click. *(uses the microphone)*
+
+**Voice your own chords** — Take the two chords of your piece and find a second voicing for each.
+
+**Name what you wrote** — A last pass over everything: intervals, qualities, modes, movement.
+
+## 13. Build a little pull. Let it land.
+
+**How do a few notes make you lean forward — and how can you let the sound breathe out?**
+
+The big feeling · building and resolving. Suggested pace: A minute now; a lifetime of little discoveries.
+
+This is one of music’s most useful feelings. You can make a tiny question, hold the listener for a beat, and answer it with one note or one chord.
+
+### The useful idea
+
+Start with a sound that feels settled. Repeat a small pattern so your ear learns it. Change one note or chord so it feels like it wants to go somewhere. Then bring it home. There is no one-size-fits-all emotion: rhythm, tone, volume and the music around it all change how the move feels. The fun part is making the expectation yourself, then choosing whether to satisfy it.
+
+### Play
+
+1. In standard tuning, play G-string fret 0 → 1 → 2 (G → G♯ → A). If you are tuned differently, find those note names somewhere else. Now compare G → A with G♯ → A. That last half-step has a stronger little “come on, land” feeling. Keep A as your landing note.
+2. Play a G7, then C. If you use open chords, G7 is 320001 and C is x32010. Let them ring. Listen for B climbing to C and F stepping down to E. In another tuning, find those note names instead of copying the grip.
+3. Make a four-beat mini-story: play C for two beats, G7 for one, then C for one. Next time, play C for two beats, G7 for two, and let C arrive on beat 1 of the next bar. Keep the chords the same; let the wait do the work.
+
+**Make something:** Make a two-bar riff that stops on a note that feels unfinished. Repeat it, change one note, and give it an ending that feels like home. Record both endings and keep the one that says what you meant.
+
+**Practical check:** Play G♯→A and G7→C on your guitar. Explain, in your own words, what felt like the wait and what felt like the landing. Then make one tiny version of your own.
+
+**Reduce it:** Only play G♯→A. Leave a beat of silence after it. Then play G→A and decide which one makes the landing feel stronger.
+
+**Go deeper:** Try Dm→G7→C. The first chord sets up the trip, G7 makes the strongest “not yet” feeling, and C is home. Then keep the notes but change the rhythm, volume or register and hear how the story changes.
+
+**Your music:** Any riff you already love; A chorus that makes you sing along; A quiet ending that feels like a release
+
+Pick a tiny moment from a song you know. Hum the note or chord that feels like it is leaning, then hum where it lands. You do not need to name the key. If the moment has no clear landing, that can be the point.
+
+**Optional source reading:** Original listening and playing exercise built from the course’s note, chord-tone, leading-note and resolution ideas.
+
+**Concept check:** What is doing the clearest little pull into A in this exercise?
+
+1. G♯, because it sits one fret below A
+2. G, because every whole step must resolve
+3. The guitar tuning
+
+<details><summary>Answer</summary>
+
+G♯, because it sits one fret below A. G♯ is a semitone below A. The sound of resolution depends on context, but this close move makes the pull easy to hear.
 
 </details>
 

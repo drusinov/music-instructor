@@ -7,6 +7,38 @@ const course = vm.runInNewContext(courseSource + '\nCOURSE');
 const taste = JSON.parse(fs.readFileSync(path.join(dir, '../reference/taste-profile.json'), 'utf8'));
 const diagnosticSource = fs.readFileSync(path.join(dir, 'diagnostic.js'), 'utf8');
 const corpus = JSON.parse(fs.readFileSync(path.join(dir, '../Knowledge/curated/concepts.json'), 'utf8'));
+const read = f => fs.readFileSync(path.join(dir, f), 'utf8');
+const musicSource = read('music.js'), listenSource = read('listen.js'), drillSource = read('drills.js'), exerciseSource = read('exercises.js');
+const { QUALITIES, MODES, PROGRESSIONS } = vm.runInNewContext(musicSource + '\n({QUALITIES,MODES,PROGRESSIONS})');
+const exercises = vm.runInNewContext(exerciseSource + '\nEXERCISES');
+
+// The same contract the concept markers have: if a drill points at something that does not
+// exist, the build stops rather than shipping an exercise that silently does nothing.
+const TYPES = ['find-note','name-note','play-note','play-interval','ear','dictation','tap','build','routine'];
+const problems = [], seen = new Set();
+const bank = { chord: QUALITIES, scale: MODES, progression: PROGRESSIONS };
+for (const [lessonId, list] of Object.entries(exercises)) {
+  if (!course.some(c => c.id === +lessonId)) problems.push(`lesson ${lessonId} has exercises but does not exist`);
+  for (const ex of list) {
+    const where = `${lessonId}/${ex.id}`;
+    if (seen.has(ex.id)) problems.push(`duplicate exercise id ${ex.id}`);
+    seen.add(ex.id);
+    if (!TYPES.includes(ex.type)) problems.push(`${where}: unknown type ${ex.type}`);
+    if (!ex.title || !ex.prompt) problems.push(`${where}: needs a title and a prompt`);
+    if (ex.source && !corpus.books[ex.source.book]) problems.push(`${where}: cites unknown book ${ex.source.book}`);
+    if (ex.type === 'ear') {
+      if (ex.mode === 'interval') (ex.bank || []).forEach(i => { if (!Number.isInteger(i) || i < 1 || i > 12) problems.push(`${where}: ${i} is not an interval in semitones`); });
+      else if (bank[ex.mode]) (ex.bank || []).forEach(k => { if (!bank[ex.mode][k]) problems.push(`${where}: ${ex.mode} "${k}" is not in music.js`); });
+      else problems.push(`${where}: unknown ear mode ${ex.mode}`);
+    }
+    if (ex.type === 'dictation') (ex.bank || []).forEach((pat, i) => { if (pat.length !== (ex.grid || 8)) problems.push(`${where}: pattern ${i} has ${pat.length} cells, grid is ${ex.grid || 8}`); });
+    if (ex.type === 'tap' && ex.pattern.length !== (ex.grid || 8)) problems.push(`${where}: pattern has ${ex.pattern.length} cells, grid is ${ex.grid || 8}`);
+    if (ex.type === 'build') (ex.bank || []).forEach(v => { if (!QUALITIES[v.q]) problems.push(`${where}: chord quality "${v.q}" is not in music.js`); });
+    if (ex.type === 'routine' && !(ex.steps || []).length) problems.push(`${where}: a routine needs steps`);
+    if (ex.by === 'degree' && !Number.isInteger(ex.root)) problems.push(`${where}: asking for degrees needs a root`);
+  }
+}
+if (problems.length) { console.error('build failed:\n  ' + problems.join('\n  ')); process.exit(1); }
 
 // Every [[marker]] in the lesson text must resolve to a concept, or the build fails.
 // Without this the markers silently degrade to bare ids in the rendered page.
@@ -25,7 +57,11 @@ const html = fs.readFileSync(path.join(dir, 'index.template.html'), 'utf8')
   .replace('/*TASTE_DATA*/', 'const TASTE = ' + json(taste) + ';')
   .replace('/*DIAGNOSTIC_DATA*/', diagnosticSource)
   .replace('/*CONCEPT_DATA*/', 'const CONCEPTS = ' + json(corpus.concepts) + ';\nconst BOOKS = ' + json(corpus.books) + ';')
-  .replace('/*APP_CODE*/', fs.readFileSync(path.join(dir, 'app.js'), 'utf8'));
+  .replace('/*EXERCISE_DATA*/', exerciseSource)
+  .replace('/*MUSIC_CODE*/', musicSource)
+  .replace('/*LISTEN_CODE*/', listenSource)
+  .replace('/*DRILL_CODE*/', drillSource)
+  .replace('/*APP_CODE*/', read('app.js'));
 fs.writeFileSync(path.join(dir, 'index.html'), html);
 const md = [
   '# Know what you play: your guitar learning path',
@@ -57,6 +93,16 @@ for (const c of course) {
   md.push('', '**Make something:** '+c.create, '', '**Practical check:** '+c.check, '', '**Reduce it:** '+c.easier, '', '**Go deeper:** '+c.stretch, '', '**Your music:** '+c.songs.join('; '), '', c.songTask, '', '**Optional source reading:** '+c.source, '', '**Concept check:** '+c.quiz.q, '');
   c.quiz.options.forEach((s,i)=>md.push(`${i+1}. ${s}`));
   md.push('', `<details><summary>Answer</summary>`, '', c.quiz.options[c.quiz.answer]+'. '+c.quiz.explain, '', '</details>', '');
+  const drills = exercises[c.id] || [];
+  if (drills.length) {
+    md.push('### Exercises', '', 'These are interactive in `index.html` — the app plays them, watches or listens, and marks them. Listed here so the written companion is complete.', '');
+    for (const ex of drills) {
+      md.push(`**${ex.title}** — ${ex.prompt}${ex.mic ? ' *(uses the microphone)*' : ''}`, '');
+      if (ex.how) md.push(ex.how, '');
+      if (ex.steps) { ex.steps.forEach((s, i) => md.push(`${i + 1}. ${s}`)); md.push(''); }
+      if (ex.source) md.push(`<small>After ${corpus.books[ex.source.book]}, p.${ex.source.page}</small>`, '');
+    }
+  }
 }
 md.push('## Glossary', '', 'Every term the lessons use, explained. In the interactive version these open in place when you click the term.', '');
 for (const [id, k] of Object.entries(corpus.concepts)) {
@@ -66,5 +112,6 @@ for (const [id, k] of Object.entries(corpus.concepts)) {
 }
 md.push('## Continue in our chat', '', 'Tell me your current lesson, guitar tuning, one thing you can play and one thing you cannot yet explain. You can also bring your progress export. Browser activity does not automatically update this chat, and the course cannot listen to or grade your guitar playing.', '');
 fs.writeFileSync(path.join(dir, 'COURSE.md'), md.join('\n'));
-console.log(`Built ${course.length} lessons, ${Object.keys(corpus.concepts).length} concepts, ${linked.length} inline term links, ${Buffer.byteLength(html)} bytes.`);
+const drillCount = Object.values(exercises).flat().length, micCount = Object.values(exercises).flat().filter(e => e.mic).length;
+console.log(`Built ${course.length} lessons, ${Object.keys(corpus.concepts).length} concepts, ${linked.length} inline term links, ${drillCount} exercises (${micCount} using the microphone) across ${Object.keys(exercises).length} lessons, ${Buffer.byteLength(html)} bytes.`);
 if (orphans.length) console.log(`Concepts reachable only via "see also": ${orphans.join(', ')}`);
