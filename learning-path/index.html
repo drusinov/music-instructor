@@ -591,8 +591,8 @@ function renderDrills(l){
    '<span class="drilltag">'+(TYPE_LABEL[e.type]||e.type)+'</span>'+(e.mic?'<span class="drilltag mic">microphone</span>':'')+'</div>'+
    '<div class="drillbody" hidden></div>'+
    (e.source?'<p class="small drillsrc">Drill after '+esc(bookCite(e.source))+'</p>':'')+'</div>';
- }).join('');
- host.innerHTML='<p class="small"><span id="drillsHead">'+drillSummary(l)+'</span> · Your playing check stays your own judgement.</p><div class="featured-drill">'+cards[0]+'</div>'+(cards.length>1?'<details class="other-drills"><summary>Try another way · '+(cards.length-1)+' more</summary><div class="other-drill-grid">'+list.slice(1).map(e=>{const r=drillRec(l,e.id);return '<div class="drill'+(r.cleared?' cleared':'')+'" id="drill-'+e.id+'"><div class="row spread"><strong>'+esc(e.title)+'</strong><span class="drillmeta">'+(r.tries?(r.cleared?'✓ cleared · best '+r.best+'%':'best '+r.best+'%'):'')+'</span></div><p class="small">'+esc(e.prompt)+'</p><div class="row"><button class="primary" data-drill="'+e.id+'">'+(r.tries?'Run it again':'Start')+'</button><span class="drilltag">'+(TYPE_LABEL[e.type]||e.type)+'</span>'+(e.mic?'<span class="drilltag mic">microphone</span>':'')+'</div><div class="drillbody" hidden></div>'+(e.source?'<p class="small drillsrc">Drill after '+esc(bookCite(e.source))+'</p>':'')+'</div>';}).join('')+'</div></details>':'');
+ });
+ host.innerHTML='<p class="small"><span id="drillsHead">'+drillSummary(l)+'</span> · Your playing check stays your own judgement.</p><div class="featured-drill">'+cards[0]+'</div>'+(cards.length>1?'<details class="other-drills"><summary>Try another way · '+(cards.length-1)+' more</summary><div class="other-drill-grid">'+cards.slice(1).join('')+'</div></details>':'');
  host.querySelectorAll('[data-drill]').forEach(b=>b.onclick=()=>startDrill(l,b.dataset.drill));
 }
 
