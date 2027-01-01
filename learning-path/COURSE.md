@@ -794,11 +794,11 @@ Choose two recordings as references for qualities such as space, density or cont
 
 1. You can name every mode quickly
 2. You can use it, explain it and change it intentionally
-3. You completed every checkbox
+3. You played it once, then came back to explain it
 
 <details><summary>Answer</summary>
 
-You can use it, explain it and change it intentionally. The destination is deliberate musical choice. The checkboxes only keep your place.
+You can use it, explain it and change it intentionally. The destination is deliberate musical choice. One pass is a starting point; changing the idea on purpose shows you can use it.
 
 </details>
 

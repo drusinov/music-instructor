@@ -1,9 +1,8 @@
 // The exercise engine.
 //
 // A drill is data (see exercises.js) plus one of the types below. Every type marks itself, so a
-// lesson can ask you to do something and then tell you whether you did it. What a drill can
-// never do is decide that you have learned the lesson: clearing one records a score, and the
-// practical check underneath stays a judgement you make.
+// lesson can ask you to do something and give immediate feedback. Clearing one records a score;
+// it marks this drill as explored, not the whole lesson as learned.
 const DRILL_PASS=0.75;
 const TYPE_LABEL={'find-note':'fretboard','name-note':'fretboard','play-note':'play it','play-interval':'play it',ear:'ear',dictation:'ear',tap:'timing',build:'fretboard',routine:'routine'};
 let RUN=null;

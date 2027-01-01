@@ -1,84 +1,68 @@
-# Music Instructor: product review and upgrade notes
+# Music Instructor: current product and engineering review
 
-This is a critical product review from six working perspectives. It is an internal design review, not a claim that named companies or a clinical specialist reviewed the app. It evaluates the current site and turns each finding into a product change or a clearly named external dependency.
+This is an internal review of the shipped static web app, not an endorsement or review by Apple, Duolingo, Mini Motorways, or a clinical professional. The design uses broad interaction ideas from those products without copying their artwork or screens.
 
-## Music teacher
+## Product review
 
-- The course has a thoughtful diagnostic, guitar-specific examples, and useful optional depth. Its main activity is still reading a lesson, then self-reporting three checks. That makes the learner work to find the playable part.
-- Short retrieval and variation are more valuable than adding another explanation. Put an audible or playable challenge first, make the next move small, then tuck the explanation behind an explicit “why?” control.
-- Review should return an idea after a gap and mix it with a related skill. A course map can show those connections; a review dock can offer a short return without making a daily streak the goal.
-- “Building and resolving music” is currently lesson 14 in the sequence. A useful musical skill needs a first-class route and repeated appearances in note, chord, rhythm, and arrangement work.
+### Music teacher
 
-## Guitarist
+- A playable action should lead. The fretboard is now the landing screen, lesson prompts start with a small practical move, and optional depth follows it.
+- Learning is organized around four related topics: find your way around; shape chords and harmony; make riffs speak; build and land an idea.
+- A lesson is marked explored when opened. There is no forced completion checklist or next-lesson chain. The baseline self-check remains optional inside the first lesson.
+- Building and resolving music has its own topic and listening examples for a half-step pull and G7 resolving to C.
 
-- The fretboard and harmony labs are practical, but the app does not open on a guitar task. Put a pick-up-and-play mission, tuning awareness, sound controls, and a short creation prompt on the main route.
-- Concepts should transfer to alternate tunings and real playing. Keep fretboard note names and sound goals available when a stored chord grip does not fit the player’s tuning.
-- Song affinity should shape examples only when a person chooses to connect a source. Do not fetch or display protected tabs; let guitarists open their own saved material and bring a link or export they are allowed to use.
-- Recording is part of playing. Add an approachable GarageBand route with clean capture, input level, arrangement, EQ, dynamics, space, and final export as hands-on decisions.
+### Guitarist
 
-## Neurodiversity and cognitive-accessibility perspective
+- The fretboard supports note, chord, scale, mode, and harmonized-chord views, alternate tunings, interval labels, and user-started synthetic previews.
+- Chord, scale, and mode formulas are shared with the harmony and ear labs. Lesson fingerings name their tuning and string order where needed.
+- The GarageBand tab keeps recording and mixing practical. Stops can be opened in any order and are recorded as explored when opened.
 
-- The old interface puts many long sections, choices, and explanations into one scroll. It can overload working memory and make it unclear where to start.
-- Keep one clear action visible at a time; use short chunks, stable controls, explicit labels, and save-and-resume. Make the explanation optional and leave the learner in control of pace.
-- Never make motion, color, sound, speed, or a streak the only signal. Respect reduced-motion settings, give visual rhythm cues alongside sound, keep audio initiated by the learner, and avoid timed dismissal.
-- Let people personalize contrast/theme, sound, text size, session length, challenge level, and the amount of explanation. A map should always have a plain list alternative and keyboard-accessible controls.
+### Cognitive accessibility
 
-## Product and interface design perspectives
+- The main route presents one useful object at a time: fretboard, DAW activity, or topic map. Explanations stay optional.
+- Motion and text-size preferences remain available after sign-in; theme is limited to light and dark. Audio is user-started and has a stop control.
+- Learning cards remain a plain, keyboard-operable alternative to the earlier map. Saved lessons are available from the profile menu.
 
-### Apple-like craft
+### Interface design
 
-- The current page still reads as a course shell with headings and cards. Give the app one coherent world, strong hierarchy, restrained controls, visible state changes, and a clear way back.
-- Keep the object in focus: the sound, the next action, or a project in progress. Do not decorate every section with a different large banner. Explain permissions before asking and keep external account data opt-in.
+- Navigation has three tabs: Fretboard, Learn DAWs, and Learning (the last appears after sign-in). Account settings and source links live in the account menu.
+- The visual system uses a restrained paper/ink palette, a sticky compact header, rounded work surfaces, and responsive topic cards. The old palette swatches, Notes tab, and repeated completion panels are removed.
 
-### Duolingo-like learning loop
+## Senior full-stack review and fix plan
 
-- The current stage list reports completion but does not make practice feel like a short playable round.
-- Mix new work with spaced returns; use small goals, specific feedback, and optional practice. Reward exploration and creative variation, not attendance or speed. A learner can skip familiar material and revisit a shaky idea.
+| Review area | Finding | Applied fix |
+| --- | --- | --- |
+| Route state | Old map renderers and references remained after the Learning map changed to topic sections. | Removed the dead map route code and made lesson navigation open any lesson. |
+| Progress state | Completion checkboxes were still changing progress and shaping the path. | Opening a lesson records it as explored; favorites are a separate state. Legacy progress fields remain readable for imports. |
+| Studio route | DAW stops still had a sequential lock and a completion button. | All stops can be opened directly; opening a stop records exploration. |
+| Auth startup | A stored auth token could expose account UI before it was validated. | The account menu and Learning nav wait for Supabase user validation at startup. |
+| Local account data | Local profile data was shared between accounts on one browser. | Local profile stores are namespaced by authenticated Supabase user ID; sign-out returns to the guest store. |
+| Imports | External progress and music files need bounds and shape checks. | Existing size limits, validation, previews, escaping, and source-link URL filtering were retained. |
+| Provider scope | Unsupported tab/event APIs would make the app brittle and encourage scraping. | Keep user-added links and local Spotify exports; do not scrape protected tab content. |
+| Theme and controls | Palette choices and hidden completion controls contradicted the requested UI. | Removed palette state and controls; retained light/dark only and removed the Notes view. |
 
-### Mini Motorways-like game structure
+### Remaining setup boundaries
 
-- The current “trail” is a list of lesson buttons. It does not behave like a world that grows from the player’s choices.
-- Start with a sparse map of musical destinations. Each short challenge connects a new place; completed work makes the player’s network visibly grow. Let branches emerge from the skills the learner chooses, while keeping an open practice sandbox.
-- Keep the map readable at a glance and let the play space carry meaning. Growth is the reward; avoid dense dashboards, punitive failure, forced timers, and cluttering the map with tutorial text.
-- Treat this as inspiration for a calm network-building loop, not a copy of Mini Motorways’ art, maps, or mechanics.
+- Supabase is optional and not configured in the repository. The owner must supply the project URL/public anon key, run the included schema, and allow the Pages redirect URL before real sign-in or cross-device sync works.
+- Auth gating controls the static app UI. The Supabase table's row-level policies protect cloud rows; no private service-role key is shipped. The lesson catalog is bundled into the public static HTML, so the gate is a product-navigation gate, not a way to keep lesson text secret from someone inspecting the source.
+- Spotify needs the owner's developer Client ID. Songkick API keys are not available through this app; source links are the current route.
 
-## Full-stack engineering
+## Music-theory proofread
 
-- The app is a single static HTML experience on GitHub Pages. It can store local progress but cannot securely provide real cross-device accounts by itself. A backend and identity provider need project credentials and data rules.
-- Spotify supports browser authorization with PKCE and user top-items scopes. It still needs a registered Spotify client ID and the exact Pages redirect URI. Ask for the smallest read-only scopes and store only the artist/track data needed for personalization.
-- Songkick says it is not processing new API key applications and directs business use toward a licensed partnership. Support a manual artist/event link route while a key is unavailable.
-- I found no supported public Ultimate Guitar API. Songsterr’s previously documented public endpoints appear deprecated. Do not scrape either site or copy tab contents. Support user-provided links and permitted exports instead.
-- A local file lane can turn a Spotify StreamingHistory / YourLibrary JSON export into a compact listening summary. CSV, JSON, TSV, and text lists can seed Songkick / tab-source pick links. Keep parsing in the browser, show a preview before saving, and discard raw files.
-- Provider connectors must fail independently, explain what they can read, show connection state, and offer disconnect/delete controls. No provider should be required to use the course.
-- Persisting personal progress in a per-browser profile is useful on one device, but it is not account login. Real login needs a configured backend and row-level access rules.
+I checked the lesson explanations, practical examples, diagnostic answers, fretboard formulas, and progression definitions against standard equal-tempered guitar theory. The main claims are internally consistent:
 
-## Change checklist
+- Standard tuning MIDI values map to E–A–D–G–B–E; the B string is a major third above G, while other adjacent string pairs are perfect fourths.
+- Interval sizes, power-chord omission of the third, triad inversions, the seven natural-minor triads, and the named E-minor chord examples agree.
+- The E Dorian and E Phrygian comparisons change the stated notes; the harmonic-minor and B7-to-Em examples use D♯ as the leading note.
+- The 3+3+2 eighth-note grouping fits one 4/4 bar; the stated 6/8 grouping differs from 3/4 by its usual beat grouping.
+- G♯→A and G7→C are valid examples of local pull and resolution, with B→C and F→E voice-leading in the latter.
 
-- [x] Replace the lesson-list landing with a sparse, expandable musical world map.
-- [x] Make missions begin with a playable prompt and put deeper reading behind optional controls.
-- [x] Make building and resolving a visible destination and retain its note and chord listening work.
-- [x] Add separate local profiles and per-profile practice preferences; provide opt-in Supabase auth/sync wiring with an RLS schema.
-- [x] Add Spotify PKCE and a top-artists/top-tracks connector. It needs the owner's registered Spotify Client ID and redirect allowlist.
-- [x] Add Songkick and tab-library link lanes plus local file imports without undocumented API calls or scraping.
-- [x] Add a step-by-step GarageBand recording, mixing, gentle-compression, and final-check studio.
-- [x] Keep free practice open, add reduced-motion and keyboard states, use visual audio cues, and avoid streak penalties.
-- [x] Preserve current lesson content, labs, progress export, and optional exploration.
+I also removed a stale quiz distractor that referred to “checkboxes” after that lesson flow was removed. Emotional descriptions are framed as listening prompts, not universal rules: context, rhythm, register, tone, and dynamics can change the effect.
 
-### Setup still needed for live accounts and providers
+## Verification
 
-- Supabase project URL and public anon key, email-link redirect allowlist, and one-time SQL setup.
-- Spotify developer Client ID with the displayed Pages URL registered as a redirect URI.
-- Songkick API keys are not currently being issued; a paid partnership is the documented route. The app uses user-added links until that changes.
-- No supported public Ultimate Guitar API was found; Songsterr's old public endpoints appear deprecated. The app opens user-added links and does not scrape either site.
-
-## Reference material
-
-- [Apple Human Interface Guidelines: accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility)
-- [Apple Human Interface Guidelines: design principles](https://developer.apple.com/design/human-interface-guidelines/design-principles)
-- [Duolingo: spaced practice in the learning path](https://blog.duolingo.com/new-duolingo-home-screen-design/)
-- [Duolingo: on-demand practice](https://blog.duolingo.com/guide-to-duolingo-practice-hub/)
-- [Dinosaur Polo Club: concepting Mini Motorways](https://dinopoloclub.com/2023/07/23/behind-the-scenes-concepting-mini-motorways/)
-- [Spotify: authorization with PKCE](https://developer.spotify.com/documentation/web-api/tutorials/code-pkce-flow)
-- [Spotify: top artists and tracks](https://developer.spotify.com/documentation/web-api/reference/get-users-top-artists-and-tracks)
-- [Songkick developer API](https://www.songkick.com/developer/)
-- [W3C WAI: make controls and page purposes understandable](https://www.w3.org/WAI/WCAG2/supplemental/objectives/o1-understandable/)
+- `node --check learning-path/app.js`
+- `node learning-path/build.cjs`
+- `git diff --check`
+- Local browser smoke review of fretboard controls, the sign-in gate, and browser console.
+- Live GitHub Pages response checked after deployment.
