@@ -48,6 +48,7 @@ This is a critical product review from six working perspectives. It is an intern
 - Spotify supports browser authorization with PKCE and user top-items scopes. It still needs a registered Spotify client ID and the exact Pages redirect URI. Ask for the smallest read-only scopes and store only the artist/track data needed for personalization.
 - Songkick says it is not processing new API key applications and directs business use toward a licensed partnership. Support a manual artist/event link route while a key is unavailable.
 - I found no supported public Ultimate Guitar API. Songsterr’s previously documented public endpoints appear deprecated. Do not scrape either site or copy tab contents. Support user-provided links and permitted exports instead.
+- A local file lane can turn a Spotify StreamingHistory / YourLibrary JSON export into a compact listening summary. CSV, JSON, TSV, and text lists can seed Songkick / tab-source pick links. Keep parsing in the browser, show a preview before saving, and discard raw files.
 - Provider connectors must fail independently, explain what they can read, show connection state, and offer disconnect/delete controls. No provider should be required to use the course.
 - Persisting personal progress in a per-browser profile is useful on one device, but it is not account login. Real login needs a configured backend and row-level access rules.
 
@@ -58,7 +59,7 @@ This is a critical product review from six working perspectives. It is an intern
 - [x] Make building and resolving a visible destination and retain its note and chord listening work.
 - [x] Add separate local profiles and per-profile practice preferences; provide opt-in Supabase auth/sync wiring with an RLS schema.
 - [x] Add Spotify PKCE and a top-artists/top-tracks connector. It needs the owner's registered Spotify Client ID and redirect allowlist.
-- [x] Add Songkick and tab-library link lanes without undocumented API calls or scraping.
+- [x] Add Songkick and tab-library link lanes plus local file imports without undocumented API calls or scraping.
 - [x] Add a step-by-step GarageBand recording, mixing, gentle-compression, and final-check studio.
 - [x] Keep free practice open, add reduced-motion and keyboard states, use visual audio cues, and avoid streak penalties.
 - [x] Preserve current lesson content, labs, progress export, and optional exploration.

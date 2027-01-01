@@ -20,8 +20,8 @@ no build needed to use it. `learning-path/COURSE.md` is the same material in rea
 - **A GarageBand studio route** — clean capture, arrangement, amp tone, EQ, space, gentle compression,
   and a final listen/export check.
 - **Player profiles** — separate local progress, practice preferences, and saved music links.
-- **Opt-in music sources** — Spotify top artists and tracks using browser PKCE, plus user-added
-  Songkick, Ultimate Guitar, and Songsterr links. The app does not fetch tabs or audio.
+- **Opt-in music sources** — Spotify top artists and tracks using browser PKCE or a local Spotify
+  JSON export, plus importable live-show and tab pick lists. The app does not fetch tabs or audio.
 - **A notebook** with progress export/import and a visual map that grows without streak pressure.
 
 ## Layout
@@ -69,9 +69,11 @@ needs a Supabase project: run `supabase-schema.sql`, add the project URL and pub
 in Profiles, then allow the exact page URL for email-link redirects. Never use a service-role
 key in the browser.
 
-Spotify needs a Spotify developer app. Register the redirect URI displayed in Sound Sources,
-paste the app Client ID, and authorize the read-only top-artists/top-tracks scope. The other
-music sites are link-based because supported public APIs are unavailable for this use.
+Spotify can connect through PKCE or you can download your personal Spotify data ZIP, unzip it,
+and import StreamingHistory / YourLibrary JSON files. Imports are analyzed in the browser and
+only a compact top-artist / top-track summary is saved to that player. Songkick, Ultimate Guitar,
+and Songsterr names can be imported from CSV, JSON, TSV, or text lists; those become source search
+links for that player. No raw file or tab content is retained.
 
 The app cannot hear or grade your guitar. Every playing check is self-assessed. Export each
 player's progress from Notebook before clearing browser storage.
