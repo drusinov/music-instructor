@@ -104,6 +104,86 @@ html[data-theme="dark"] input,html[data-theme="dark"] select,html[data-theme="da
 @media(max-width:850px){.control-main{grid-template-columns:repeat(2,minmax(0,1fr))}.split{grid-template-columns:1fr}}
 @media(max-width:540px){#lab .fretboard-heading{align-items:flex-start}.control-main{grid-template-columns:1fr 1fr}.control-main label:first-child{grid-column:span 2}.control-secondary>label{flex:1 1 140px}.tuning-panel{flex-basis:100%}#lab .fret{min-height:40px}}
 
+
+.control-main{grid-template-columns:repeat(3,minmax(0,1fr))}
+#lab .fretboard-heading{padding:5px 0 11px}
+#lab .fretboard-heading h1{font-size:clamp(25px,2.4vw,34px);letter-spacing:-1.25px}
+#lab .fretboard-heading .eyebrow{font-size:10px;letter-spacing:1.6px}
+#lab .fretboard-controls{padding:10px;margin-bottom:9px}
+.control-secondary{gap:8px;margin-top:8px}
+.control-secondary>label{flex:0 1 165px;min-width:130px}
+#boardVoicingWrap,#boardInversionWrap,#boardGripWrap,#boardRangeWrap{flex-basis:160px}
+.display-panel{align-self:end;flex:0 1 165px;min-width:150px;margin:0;padding:7px 10px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+.display-panel summary{min-height:25px;color:var(--ink);font-size:13px}
+.display-panel-body{display:flex;gap:8px;padding-top:7px}
+.display-panel-body label{flex:1;display:grid;gap:3px;color:var(--muted);font-size:11px}
+.display-panel-body select{min-width:0;min-height:34px;padding:5px;font-size:12px}
+.board-legend{min-height:20px;margin:5px 2px;gap:12px}
+.board-legend i{width:10px;height:10px}
+#lab .boardwrap{padding:8px 10px;border-radius:12px;background:linear-gradient(180deg,transparent 0 49%,color-mix(in srgb,var(--muted) 24%,transparent) 49.5% 50.5%,transparent 51% 100%),var(--soft)}
+#lab .board{width:100%;min-width:690px;gap:2px}
+#lab .stringlabel{font-size:11px;white-space:nowrap}
+#lab .fret{min-height:39px;padding:3px 1px;font-size:11px;border-color:color-mix(in srgb,var(--line) 75%,transparent);border-radius:5px}
+#lab .colhead{min-height:26px;line-height:1.05}
+.fret-inlay{display:flex;align-items:center;justify-content:center;gap:3px;height:7px;margin-top:4px}
+.fret-inlay i{width:4px;height:4px;border-radius:50%;background:var(--muted);opacity:.7}
+#lab .fret.root{background:var(--accent);color:var(--onaccent)}
+#lab .fret.third-tone{background:color-mix(in srgb,var(--accent) 37%,var(--paper));color:var(--ink)}
+#lab .fret.fifth-tone{background:color-mix(in srgb,var(--accent) 25%,var(--paper));color:var(--ink)}
+#lab .fret.extension-tone{background:color-mix(in srgb,var(--accent) 14%,var(--paper));color:var(--ink)}
+#lab .fret.harmony-root-tone{background:color-mix(in srgb,var(--accent) 48%,var(--paper));color:var(--ink)}
+#lab .fret.harmony-tone{background:color-mix(in srgb,var(--accent) 28%,var(--paper));color:var(--ink)}
+#lab .fret.scale-tone{background:color-mix(in srgb,var(--accent) 11%,var(--paper));color:var(--ink)}
+#lab .fret[aria-pressed="true"]{outline:2px solid var(--warm);outline-offset:-2px;z-index:1}
+#lab .fret:focus-visible{z-index:2}
+#lab .harmonized-chords{margin-bottom:6px}
+#lab .voicing-summary{margin:0 2px 3px}
+#lab .note-detail{margin:7px 2px 9px}
+@media(max-width:850px){.control-main{grid-template-columns:repeat(3,minmax(0,1fr))}.control-secondary>label{flex:1 1 145px}.display-panel{flex:1 1 150px}}
+@media(max-width:600px){#lab .fretboard-heading{gap:8px}.control-main{grid-template-columns:repeat(2,minmax(0,1fr))}.control-main label:first-child{grid-column:span 2}.control-secondary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.control-secondary>label,.display-panel{min-width:0;width:100%;flex:auto}.display-panel-body{flex-wrap:wrap}.display-panel-body label{min-width:110px}}
+
+
+.control-main{grid-template-columns:repeat(3,minmax(0,1fr))}
+#lab .fretboard-heading{padding:5px 0 11px}
+#lab .fretboard-heading h1{font-size:clamp(25px,2.4vw,34px);letter-spacing:-1.25px}
+#lab .fretboard-heading .eyebrow{font-size:10px;letter-spacing:1.6px}
+#lab .fretboard-controls{padding:10px;margin-bottom:9px}
+.control-secondary{gap:8px;margin-top:8px}
+.control-secondary>label{flex:0 1 165px;min-width:130px}
+#boardVoicingWrap,#boardInversionWrap,#boardGripWrap,#boardRangeWrap{flex-basis:160px}
+.display-panel{align-self:end;flex:0 1 165px;min-width:150px;margin:0;padding:7px 10px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+.display-panel summary{min-height:25px;color:var(--ink);font-size:13px}
+.display-panel-body{display:flex;gap:8px;padding-top:7px}
+.display-panel-body label{flex:1;display:grid;gap:3px;color:var(--muted);font-size:11px}
+.display-panel-body select{min-width:0;min-height:34px;padding:5px;font-size:12px}
+.board-legend{min-height:20px;margin:5px 2px;gap:12px}
+.board-legend i{width:10px;height:10px}
+.legend-third{background:color-mix(in srgb,var(--accent) 37%,var(--paper))}
+.legend-fifth{background:color-mix(in srgb,var(--accent) 25%,var(--paper))}
+.legend-extra{background:color-mix(in srgb,var(--accent) 14%,var(--paper))}
+#lab .boardwrap{padding:8px 10px;border-radius:12px;background:var(--soft)}
+#lab .board{width:100%;min-width:690px;column-gap:2px;row-gap:0}
+#lab .stringlabel{font-size:11px;white-space:nowrap;border-bottom:1px solid color-mix(in srgb,var(--muted) 32%,transparent)}
+#lab .fret{min-height:39px;padding:3px 1px;font-size:11px;border-color:color-mix(in srgb,var(--line) 75%,transparent);border-right-color:color-mix(in srgb,var(--muted) 24%,var(--line));border-bottom:1px solid color-mix(in srgb,var(--muted) 32%,transparent);border-radius:4px;font-variant-numeric:tabular-nums}
+#lab .fret[data-fret="0"]{border-right:3px solid color-mix(in srgb,var(--ink) 70%,var(--line))}
+#lab .colhead{min-height:27px;line-height:1.05}
+.fret-inlay{display:flex;align-items:center;justify-content:center;gap:3px;height:7px;margin-top:4px}
+.fret-inlay i{width:4px;height:4px;border-radius:50%;background:var(--muted);opacity:.7}
+#lab .fret.root{background:var(--accent);color:var(--onaccent)}
+#lab .fret.third-tone{background:color-mix(in srgb,var(--accent) 37%,var(--paper));color:var(--ink)}
+#lab .fret.fifth-tone{background:color-mix(in srgb,var(--accent) 25%,var(--paper));color:var(--ink)}
+#lab .fret.extension-tone{background:color-mix(in srgb,var(--accent) 14%,var(--paper));color:var(--ink)}
+#lab .fret.harmony-root-tone{background:color-mix(in srgb,var(--accent) 48%,var(--paper));color:var(--ink)}
+#lab .fret.harmony-tone{background:color-mix(in srgb,var(--accent) 28%,var(--paper));color:var(--ink)}
+#lab .fret.scale-tone{background:color-mix(in srgb,var(--accent) 11%,var(--paper));color:var(--ink)}
+#lab .fret[aria-pressed="true"]{outline:2px solid var(--warm);outline-offset:-2px;z-index:1}
+#lab .fret:focus-visible{z-index:2}
+#lab .harmonized-chords{margin-bottom:6px}
+#lab .voicing-summary{margin:0 2px 3px}
+#lab .note-detail{margin:7px 2px 9px}
+@media(max-width:850px){.control-main{grid-template-columns:repeat(3,minmax(0,1fr))}.control-secondary>label{flex:1 1 145px}.display-panel{flex:1 1 150px}}
+@media(max-width:600px){#lab .fretboard-heading{gap:8px}.control-main{grid-template-columns:repeat(2,minmax(0,1fr))}.control-main label:first-child{grid-column:span 2}.control-secondary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.control-secondary>label,.display-panel{min-width:0;width:100%;flex:auto}.display-panel-body{flex-wrap:wrap}.display-panel-body label{min-width:110px}}
+
 </style></head><body>
 <header class="topbar"><a class="brand" href="./index.html" aria-label="Music Instructor home"><span class="brand-mark" aria-hidden="true">mi</span><span>music instructor</span></a><nav aria-label="Main"><button data-view="lab" aria-pressed="true">Fretboard</button><button data-view="studio">Learn DAWs</button><button id="learningNav" data-view="path" hidden>Learning</button></nav><div class="top-actions"><button id="themeToggle" aria-label="Switch to dark mode" title="Switch to dark mode"><span aria-hidden="true">◐</span><span id="themeLabel">Light</span></button><div class="account-anchor"><button id="accountButton" aria-expanded="false" aria-controls="accountMenu"><span id="accountAvatar" aria-hidden="true">♩</span><span id="accountButtonLabel">Sign in</span><span aria-hidden="true">⌄</span></button><div id="accountMenu" class="account-menu" hidden><div id="signedOutMenu"><p>Sign in to open your Learning path and saved player settings.</p><button id="openAccount" class="primary">Sign in / set up account</button></div><div id="signedInMenu" hidden><p id="accountSummary" class="small"></p><button data-view="profile">Profile & saved lessons</button><button data-view="music">Music sources</button><button id="menuSignOut">Sign out</button></div></div></div></div></header>
 <div id="notice" role="status"></div><main class="shell">
@@ -124,21 +204,23 @@ html[data-theme="dark"] input,html[data-theme="dark"] select,html[data-theme="da
 <label id="harmonyKeyWrap" hidden>Harmony<select id="harmonyKey"><option value="major">Major</option><option value="minor">Natural minor</option></select></label>
 </div>
 <div class="control-secondary">
-<label id="boardVoicingWrap" hidden>Chord view<select id="boardVoicing"><option value="all">All notes on the neck</option><option value="shapes">Compact chord shapes</option></select></label>
-<label>Labels<select id="labels"><option value="note">Note names</option><option value="degree">Intervals from root</option></select></label>
-<label>Sound<select id="voiceSelect"><option value="pluck">Warm pluck</option><option value="soft">Soft sine</option><option value="sustain">Sustained</option></select></label>
+<label id="boardVoicingWrap" hidden>Chord view<select id="boardVoicing"><option value="all">All notes on the neck</option><option value="shapes">Chord grips</option></select></label>
+<label id="boardInversionWrap" hidden>Bass note<select id="boardInversion"></select></label>
+<label id="boardGripWrap" hidden>Grip<select id="boardGrip"><option value="all">All grips</option></select></label>
+<label id="boardRangeWrap">Neck<select id="boardFrets"><option value="12">Open–12</option><option value="24">Open–24</option></select></label>
+<details id="displayPanel" class="display-panel"><summary>Labels & sound</summary><div class="display-panel-body"><label>Labels<select id="labels"><option value="note">Note names</option><option value="degree">Intervals from root</option></select></label><label>Sound<select id="voiceSelect"><option value="pluck">Warm pluck</option><option value="soft">Soft sine</option><option value="sustain">Sustained</option></select></label></div></details>
 <details id="tuningPanel" class="tuning-panel"><summary id="tuningSummary">Guitar setup · Standard tuning</summary><div class="tuning-panel-body"><label>Setup <select id="preset"><option value="standard">6 · Standard</option><option value="dropD">6 · Drop D</option><option value="dropC">6 · Drop C</option><option value="eb">6 · E♭ standard</option><option value="seven">7 · B standard</option><option value="dropA">7 · Drop A</option><option value="custom">Custom</option></select></label><p class="small">Adjust the open pitch for each string.</p><div id="tuning" class="tuning"></div></div></details>
 </div>
 </div>
 <div id="harmonizedChords" class="harmonized-chords" hidden></div>
 <div id="voicingSummary" class="voicing-summary" hidden></div>
-<div class="board-legend" aria-label="Fretboard colors"><span><i class="legend-root"></i>Root</span><span><i class="legend-tone"></i>Selected notes</span></div>
+<div id="boardLegend" class="board-legend" aria-label="Fretboard colors"></div>
 <div class="boardwrap"><div id="board" class="board" aria-label="Interactive guitar fretboard"></div></div>
 <p id="noteDetail" class="note-detail" aria-live="polite">Select a fret to hear it and see its relationship to the root.</p>
 <details id="tunerPanel" class="tool-drawer"><summary>Check your tuning</summary><div class="tool-drawer-body"><button id="micToggle" aria-pressed="false">Start listening</button><p class="small">The microphone names a note and estimates how far it is from pitch.</p><div id="tunerRead" class="micread">Not listening.</div><p id="micErr" class="small"></p></div></details>
 <details id="rhythmLab" class="tool-drawer"><summary>Build a rhythm</summary><div class="tool-drawer-body"><div class="row rhythm-controls"><label>Grid <select id="grid"><option value="8">4/4 · eighth notes</option><option value="16">4/4 · sixteenth notes</option><option value="6">6/8 · eighth notes</option></select></label><label><span id="tempoUnit">Quarter-note</span> BPM <input id="bpm" type="number" min="35" max="180" value="70" style="width:88px"></label><button id="playRhythm" class="primary">Play</button><button id="stopRhythm">Stop</button></div><div id="rhythmGrid" class="rhythm"></div><div class="row"><button id="straight">Straight pulse</button><button id="group332">3 + 3 + 2</button></div><p id="rhythmStatus" class="feedback" aria-live="polite"></p></div></details>
 <details id="harmonyLab" class="tool-drawer"><summary>Hear chords and movement</summary><div class="tool-drawer-body">
-<div class="split"><div><h4>Chord</h4><div class="row"><label>Root <select id="hRoot"></select></label><label>Quality <select id="hQual"></select></label><label>Inversion <select id="hInv"><option value="0">Root position</option><option value="1">1st inversion</option><option value="2">2nd inversion</option></select></label></div><div class="row"><button id="playChord" class="primary">Play chord</button><button id="revealChord">Show notes</button><button id="chordBoard">Put on fretboard</button></div><p id="chordDetail" class="feedback" aria-live="polite"></p></div>
+<div class="split"><div><h4>Chord</h4><div class="row"><label>Root <select id="hRoot"></select></label><label>Quality <select id="hQual"></select></label><label>Inversion <select id="hInv"></select></label></div><div class="row"><button id="playChord" class="primary">Play chord</button><button id="revealChord">Show notes</button><button id="chordBoard">Put on fretboard</button></div><p id="chordDetail" class="feedback" aria-live="polite"></p></div>
 <div><h4>Chord movement</h4><div class="row"><label>Home <select id="pRoot"></select></label><label>Progression <select id="pProg"></select></label></div><div class="row"><button id="playProg" class="primary">Play</button><button id="revealProg">Show chords</button></div><p id="progDetail" class="feedback" aria-live="polite"></p></div></div>
 <div class="split"><div><h4>Scales and modes</h4><div class="row"><label>Home <select id="mRoot"></select></label><label>Collection <select id="mMode"></select></label></div><div class="row"><button id="playMode" class="primary">Play over a drone</button><button id="modeBoard">Put on fretboard</button></div><p id="modeDetail" class="feedback" aria-live="polite"></p></div>
 <div><h4>Interval check</h4><div class="row"><label>Order <select id="earDir"><option value="up">Second note higher</option><option value="down">Second note lower</option><option value="harmonic">Both at once</option></select></label><button id="newEar" class="primary">Play a pair</button><button id="replayEar">Replay</button></div><div class="dopts earopts" id="earOpts"></div><p id="earFeedback" class="feedback" aria-live="polite">Start with a new pair.</p></div></div>
