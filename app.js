@@ -110,7 +110,7 @@
     const start=Number(state.position);return fret===0&&start===0?true:fret>=start&&fret<=start+4;
   }
   function renderBoard(){
-    const board=$("#fretboard");board.style.setProperty("--fret-count",state.fretCount);board.classList.toggle("lefty",state.lefty);
+    const board=$("#fretboard");board.style.setProperty("--fret-count",state.fretCount+1);board.classList.toggle("lefty",state.lefty);
     const frets=state.fretCount;let html=`<div class="fret-head"><span class="open-label">String</span>${Array.from({length:frets+1},(_,f)=>`<span class="fret-num">${f===0?"Open":f}</span>`).join("")}</div>`;
     const tuning=TUNINGS[state.tuning].notes;
     for(let row=5;row>=0;row--){
