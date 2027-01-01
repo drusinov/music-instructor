@@ -59,7 +59,7 @@ This is a critical product review from six working perspectives. It is an intern
 - [x] Add separate local profiles and per-profile practice preferences; provide opt-in Supabase auth/sync wiring with an RLS schema.
 - [x] Add Spotify PKCE and a top-artists/top-tracks connector. It needs the owner's registered Spotify Client ID and redirect allowlist.
 - [x] Add Songkick and tab-library link lanes without undocumented API calls or scraping.
-- [x] Add a step-by-step GarageBand recording, mixing, and final-check studio.
+- [x] Add a step-by-step GarageBand recording, mixing, gentle-compression, and final-check studio.
 - [x] Keep free practice open, add reduced-motion and keyboard states, use visual audio cues, and avoid streak penalties.
 - [x] Preserve current lesson content, labs, progress export, and optional exploration.
 

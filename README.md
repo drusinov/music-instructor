@@ -17,7 +17,8 @@ no build needed to use it. `learning-path/COURSE.md` is the same material in rea
   the relevant lab already set up.
 - **Three labs** — a tuning-aware fretboard (6, 7-string and custom), a rhythm pattern
   editor, and chord/mode/interval playback.
-- **A GarageBand studio route** — clean capture, arrangement, amp tone, EQ, space, and final listen.
+- **A GarageBand studio route** — clean capture, arrangement, amp tone, EQ, space, gentle compression,
+  and a final listen/export check.
 - **Player profiles** — separate local progress, practice preferences, and saved music links.
 - **Opt-in music sources** — Spotify top artists and tracks using browser PKCE, plus user-added
   Songkick, Ultimate Guitar, and Songsterr links. The app does not fetch tabs or audio.
