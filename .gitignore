@@ -1,7 +1,0 @@
-.DS_Store
-tmp/
-
-# Source books are copyrighted scans/EPUBs — never publish them.
-Knowledge/inbox/
-Knowledge/derived/
-.claude/
