@@ -111,13 +111,13 @@ $('preset').onchange=()=>{state.preset=$('preset').value;if(presets[state.preset
 $('root').innerHTML=names.map((n,i)=>`<option value="${i}">${n}</option>`).join('');['root','collection','labels'].forEach(id=>{$(id).value=state[id];$(id).onchange=()=>{state[id]=id==='root'?+$(id).value:$(id).value;save();renderBoard();};});
 const DIATONIC_LETTERS=['C','D','E','F','G','A','B'],NATURAL_PITCH={C:0,D:2,E:4,F:5,G:7,A:9,B:11};
 function spellDiatonicPitch(root,degree,targetPc){const tonic=shortNames[pcOf(root)][0],base=DIATONIC_LETTERS.indexOf(tonic),letter=DIATONIC_LETTERS[(base+degree)%7];let accidental=pcOf(targetPc-NATURAL_PITCH[letter]);if(accidental>6)accidental-=12;return letter+(accidental===0?'':accidental===1?'♯':accidental===-1?'♭':accidental===2?'𝄪':accidental===-2?'𝄫':accidental>0?'♯'.repeat(accidental):'♭'.repeat(-accidental));}
-function spelledScaleNote(degree,scale,root=state.root){return spellDiatonicPitch(root,degree,root+scale[degree]);}
-function scaleDegreeLetters(collection,count){if(count===5&&collection==='pent')return[0,2,3,4,6];if(count===5&&collection==='majpent')return[0,1,2,4,5];if(count===6&&collection==='blues')return[0,2,3,4,4,6];return Array.from({length:count},(_,i)=>i);}
+function scaleDegreeLetters(collection,count){if(count===5&&collection==='pent')return[0,2,3,4,6];if(count===5&&collection==='majpent')return[0,1,2,4,5];if(count===6&&collection==='blues')return[0,2,3,3,4,6];return Array.from({length:count},(_,i)=>i);}
+function spelledScaleNote(degree,scale,root=state.root,collection='ionian'){const degrees=scaleDegreeLetters(collection,scale.length);return spellDiatonicPitch(root,degrees[degree],root+scale[degree]);}
 function spellFromScale(root,pc,scale,collection='ionian'){
- const target=pcOf(pc),exact=scale.findIndex((offset,i)=>pcOf(root+offset)===target);if(exact>=0)return spelledScaleNote(exact,scale,root);
+ const target=pcOf(pc),exact=scale.findIndex((offset,i)=>pcOf(root+offset)===target);if(exact>=0)return spelledScaleNote(exact,scale,root,collection);
  const degrees=scaleDegreeLetters(collection,scale.length),candidates=[];
  for(let i=0;i<scale.length;i++){const base=pcOf(root+scale[i]);if(pcOf(base+1)===target){const next=i+1<scale.length?degrees[i+1]:degrees[0]+7;candidates.push(spellDiatonicPitch(root,next,target));}if(pcOf(base-1)===target)candidates.push(spellDiatonicPitch(root,degrees[i],target));}
- if(candidates.length){const notes=scale.map((offset,i)=>spelledScaleNote(i,scale,root)),flats=notes.filter(x=>x.includes('♭')).length,sharps=notes.filter(x=>x.includes('♯')).length,preferFlat=flats>sharps;return candidates.find(x=>preferFlat?x.includes('♭'):x.includes('♯'))||candidates[0];}
+ if(candidates.length){const notes=scale.map((offset,i)=>spelledScaleNote(i,scale,root,collection)),flats=notes.filter(x=>x.includes('♭')).length,sharps=notes.filter(x=>x.includes('♯')).length,preferFlat=flats>sharps;return candidates.find(x=>preferFlat?x.includes('♭'):x.includes('♯'))||candidates[0];}
  return shortNames[target];
 }
 function chordDegreeForInterval(interval){const octave=Math.floor(interval/12),pc=pcOf(interval),degree=pc===0?0:pc<=2?1:pc<=4?2:pc===5?3:pc<=8?4:pc===9?5:6;return octave*7+degree;}
@@ -155,7 +155,7 @@ function renderBoard(){
   const chordTypes=state.harmonyScale==='minor'?['min','dim','maj','min','min','maj','maj']:['maj','min','min','maj','maj','min','dim'];
   const degree=state.harmonyDegree,rootOffset=scale[degree],chordQuality=chordTypes[degree],chordRoot=pcOf(state.root+rootOffset);highlight=[rootOffset,scale[(degree+2)%7],scale[(degree+4)%7]];
   selectedChord={root:chordRoot,quality:chordQuality,tones:QUALITIES[chordQuality].iv.map(n=>pcOf(chordRoot+n))};
-  harmonyNames=roman.map((r,i)=>`${r} · ${spelledScaleNote(i,scale)}${QUALITIES[chordTypes[i]].n}`);
+  harmonyNames=roman.map((r,i)=>`${r} · ${spelledScaleNote(i,scale,state.root,context.collection)}${QUALITIES[chordTypes[i]].n}`);
  }
  const grips=lens==='chord'&&state.boardVoicing==='shapes'?compactChordGrips(strings,state.root,quality.iv,fretCount,state.boardInversion):[];
  if(state.boardGrip!=='all'&&Number(state.boardGrip)>=grips.length)state.boardGrip='all';
