@@ -1,1 +1,88 @@
 
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4ee">
+  <meta name="description" content="An interactive guitar fretboard for exploring notes, chords, scales, and practice ideas.">
+  <title>Music Instructor · Guitar fretboard</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="extras.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-button menu-button" id="menuToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <a class="brand" href="#/home" aria-label="Music Instructor home"><span class="brand-mark">MI</span><span>music instructor</span></a>
+    <div class="top-actions">
+      <button class="icon-button search-button" id="searchOpen" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.4"></circle><path d="m16 16 4.4 4.4"></path></svg><span>Search</span></button>
+      <button class="icon-button theme-button" id="themeToggle" aria-label="Switch theme"><span aria-hidden="true">◐</span><span id="themeLabel">Light</span></button>
+      <button class="profile-button" id="profileOpen"><span class="avatar" id="avatarMark">♪</span><span id="profileLabel">Profile</span><span class="chevron">⌄</span></button>
+    </div>
+  </header>
+
+  <div class="scrim" id="scrim"></div>
+  <aside class="side-drawer" id="drawer" aria-label="Main navigation" aria-hidden="true">
+    <div class="drawer-head"><strong>Explore</strong><button class="icon-button close-button" id="menuClose" aria-label="Close menu">×</button></div>
+    <nav id="mainNav"></nav>
+    <div class="drawer-foot"><span>Music Instructor</span><span>Made for curious players</span></div>
+  </aside>
+
+  <div class="search-layer" id="searchLayer" aria-hidden="true">
+    <div class="search-card"><div class="search-card-head"><span>Find a pattern or tool</span><button class="icon-button" id="searchClose" aria-label="Close search">×</button></div>
+      <label class="search-input-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.4"></circle><path d="m16 16 4.4 4.4"></path></svg><input id="searchInput" type="search" placeholder="Try ‘A minor’ or ‘chord finder’" autocomplete="off"></label>
+      <div class="search-results" id="searchResults"><p class="muted">Start typing to explore.</p></div>
+    </div>
+  </div>
+
+  <main class="page-shell">
+    <section class="page-heading">
+      <div><p class="eyebrow" id="eyebrow">YOUR GUITAR, OPENED UP</p><h1 id="pageTitle">Find your way around the neck.</h1><p class="intro" id="pageIntro">Pick a note, chord, or scale. The fretboard changes with you.</p></div>
+      <button class="favorite-toggle" id="favoriteToggle" aria-pressed="false"><span class="star">☆</span><span>Save this view</span></button>
+    </section>
+
+    <section class="workspace" aria-label="Interactive fretboard">
+      <div class="control-row">
+        <div class="control-group primary-controls">
+          <label class="select-control"><span>Show</span><select id="displayType"><option value="notes">Notes</option><option value="scale">Scale</option><option value="chord">Chord</option><option value="arpeggio">Arpeggio</option></select></label>
+          <label class="select-control"><span>Root</span><select id="rootSelect"></select></label>
+          <label class="select-control pattern-control"><span id="patternLabel">Pattern</span><select id="patternSelect"></select></label>
+        </div>
+        <div class="control-group utility-controls">
+          <label class="select-control compact-control"><span>Labels</span><select id="labelStyle"><option value="note">Note names</option><option value="formula">Intervals</option><option value="none">No labels</option></select></label>
+          <button class="outline-button play-button" id="playPattern"><span class="play-icon">▶</span> Play</button>
+        </div>
+      </div>
+
+      <details class="setup-details">
+        <summary><span class="summary-caret">▸</span><span>Guitar setup</span><span class="setup-summary" id="setupSummary">6 strings · Standard tuning · Right handed</span></summary>
+        <div class="setup-options">
+          <label class="select-control"><span>Tuning</span><select id="tuningSelect"></select></label>
+          <label class="select-control"><span>Fret view</span><select id="fretCount"><option value="12">12 frets</option><option value="17">17 frets</option><option value="22" selected>22 frets</option></select></label>
+          <label class="select-control"><span>Position</span><select id="positionSelect"><option value="all">All positions</option><option value="0">Open / 1st</option><option value="3">3rd position</option><option value="5">5th position</option><option value="7">7th position</option><option value="9">9th position</option><option value="12">12th position</option></select></label>
+          <button class="toggle-option" id="handToggle" aria-pressed="false"><span class="toggle-track"><i></i></span><span>Left handed</span></button>
+          <button class="toggle-option" id="formulaToggle" aria-pressed="false"><span class="toggle-track"><i></i></span><span>Show formulas</span></button>
+        </div>
+      </details>
+
+      <div class="board-topline"><div><h2 id="boardTitle">C Major Scale</h2><p id="boardMeta">C · D · E · F · G · A · B <span class="dot-separator">·</span> 7 notes</p></div><div class="board-actions"><button class="text-button" id="clearPicked" hidden>Clear picked notes</button><button class="icon-button small-icon" id="boardHelp" aria-label="About the fretboard" title="About the fretboard">i</button></div></div>
+      <div class="fretboard-scroll" id="fretboardScroll"><div class="fretboard" id="fretboard"></div></div>
+      <div class="board-legend"><span><i class="legend-dot root-dot"></i>Root</span><span><i class="legend-dot scale-dot"></i>Other notes</span><span class="legend-note">Tap any note to hear it</span></div>
+
+      <div class="board-footer">
+        <div class="board-stats" id="boardStats"></div>
+        <div class="play-settings"><label>Tempo <input id="tempo" type="range" min="50" max="180" value="90"><output id="tempoValue">90</output></label><button class="text-button" id="directionToggle">Direction: low to high</button></div>
+      </div>
+    </section>
+
+    <section class="content-grid" id="contentGrid"></section>
+    <footer class="page-footer"><span>Music Instructor</span><span>A little fretboard time goes a long way.</span></footer>
+  </main>
+
+  <dialog class="profile-dialog" id="profileDialog"><form method="dialog"><div class="dialog-head"><div><p class="eyebrow">YOUR CORNER</p><h2>Player profile</h2></div><button class="icon-button" aria-label="Close">×</button></div><p class="muted">Your practice preferences and saved views stay in this browser.</p><label class="field-label">What should we call you?<input id="nameInput" maxlength="32" placeholder="Your name"></label><div class="profile-summary"><span class="avatar large-avatar" id="dialogAvatar">♪</span><div><strong id="dialogName">Player</strong><span>Local profile</span></div></div><menu><button class="solid-button" id="saveName" value="default">Save profile</button></menu></form></dialog>
+
+  <dialog class="info-dialog" id="infoDialog"><form method="dialog"><div class="dialog-head"><h2 id="infoTitle">About this board</h2><button class="icon-button" aria-label="Close">×</button></div><p id="infoBody">Each dot is a note on a string. Select a pattern to see its notes across the neck.</p><menu><button class="solid-button" value="default">Got it</button></menu></form></dialog>
+</body>
+</html>
