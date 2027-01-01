@@ -4,7 +4,6 @@ const vm = require('node:vm');
 const dir = __dirname;
 const courseSource = fs.readFileSync(path.join(dir, 'course.js'), 'utf8');
 const course = vm.runInNewContext(courseSource + '\nCOURSE');
-const taste = JSON.parse(fs.readFileSync(path.join(dir, '../reference/taste-profile.json'), 'utf8'));
 const diagnosticSource = fs.readFileSync(path.join(dir, 'diagnostic.js'), 'utf8');
 const corpus = JSON.parse(fs.readFileSync(path.join(dir, '../Knowledge/curated/concepts.json'), 'utf8'));
 const read = f => fs.readFileSync(path.join(dir, f), 'utf8');
@@ -54,7 +53,6 @@ const orphans = Object.keys(corpus.concepts).filter(c => !linked.includes(c));
 const json = o => JSON.stringify(o).replace(/<\//g, '<\\/');
 const html = fs.readFileSync(path.join(dir, 'index.template.html'), 'utf8')
   .replace('/*COURSE_DATA*/', courseSource)
-  .replace('/*TASTE_DATA*/', 'const TASTE = ' + json(taste) + ';')
   .replace('/*DIAGNOSTIC_DATA*/', diagnosticSource)
   .replace('/*CONCEPT_DATA*/', 'const CONCEPTS = ' + json(corpus.concepts) + ';\nconst BOOKS = ' + json(corpus.books) + ';')
   .replace('/*EXERCISE_DATA*/', exerciseSource)
